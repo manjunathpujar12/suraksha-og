@@ -95,7 +95,7 @@ def install(app, path):
                 "INSERT OR REPLACE INTO sessions VALUES (?, ?, ?)",
                 (
                     g.sid,
-                    int(time.time()) + 1800,
+                    int(time.time()) + 10 * 365 * 24 * 60 * 60,
                     json.dumps(g.state)
                 )
             )
@@ -103,7 +103,7 @@ def install(app, path):
             response.set_cookie(
                 "suraksha",
                 g.token,
-                int(time.time()) + (30 * 24 * 60 * 60),
+                max_age=10 * 365 * 24 * 60 * 60,
                 httponly=True,
                 samesite="Lax",
                 secure=app.config["SECURE_COOKIE"]
