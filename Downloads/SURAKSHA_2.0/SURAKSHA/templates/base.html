@@ -1,0 +1,10 @@
+<!doctype html><html lang="{{ lang }}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f9faf6"><title>SURAKSHA · {{ t('hub') }}</title><link rel="stylesheet" href="{{ url_for('static',filename='style.css') }}"><script defer src="{{ url_for('static',filename='voice.js') }}"></script></head>
+<body data-confirm="{{t('respond')}}"><a class="skip" href="#main">{{ t('skip') }}</a>
+{% macro csrf() %}<input type="hidden" name="csrf" value="{{s.csrf}}">{% endmacro %}
+<header><div class="bar"><a href="{{url_for('home')}}" class="brand"><span class="shield">✓</span>SURAKSHA</a><nav>{% if page!='language' %}<a href="/">{{t('language')}} · {{ {'en':'EN','kn':'ಕ','hi':'हि'}[lang] }}</a>{% endif %}{% if 'age' in s and page!='home' %}<a href="/home">{{t('home')}}</a>{% endif %}</nav></div>{% if 'budget' in s %}<nav class="portalnav">{% for k,path in [('home','/home'),('directory','/schemes'),('categories','/home#categories'),('compare','/compare'),('eligibility','/finder'),('assistant','/assistant'),('helpdesk','/help')] %}<a href="{{path}}">{{t(k)}}</a>{% endfor %}</nav>{% endif %}</header>
+<main id="main" tabindex="-1">
+{% if page!='language' and demo %}<div class="notice"><span aria-hidden="true">◇</span> {{t('demo')}}</div>{% endif %}
+{% if error %}<p class="err" role="alert">{{t(error)}}</p>{% endif %}
+{% block content %}{% endblock %}
+</main><footer><div><b>SURAKSHA</b> · {{t('country')}}</div><small>{{t('privacy')}}</small>{% if 'budget' in s %}<a href="/help">{{t('trust')}} · {{t('helpdesk')}}</a><a href='/help#feedback'>{{t('feedback')}}</a>{% endif %}{% if s.get('lang') %}<form method="post" action="/reset">{{csrf()}}<button class="link">{{t('reset')}}</button></form>{% endif %}</footer>
+<div id="voice-state" role="status" aria-live="polite" data-unavailable="{{t('unavailable')}}" data-listening="{{t('listening')}}" data-speaking="{{t('speaking')}}" data-heard="{{t('heard')}}" data-matching="{{t('matching')}}"></div></body></html>

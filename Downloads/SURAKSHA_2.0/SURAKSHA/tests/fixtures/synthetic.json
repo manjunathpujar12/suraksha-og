@@ -1,0 +1,365 @@
+{
+  "questions": {
+    "type": {
+      "label": {
+        "en": "What protection are you looking for?",
+        "kn": "ನಿಮಗೆ ಯಾವ ರೀತಿಯ ವಿಮೆ ಬೇಕು?",
+        "hi": "आप किस तरह का बीमा खोज रहे हैं?"
+      },
+      "options": {
+        "life": {
+          "en": "Life insurance",
+          "kn": "ಜೀವ ವಿಮೆ",
+          "hi": "जीवन बीमा"
+        },
+        "accident": {
+          "en": "Accident insurance",
+          "kn": "ಅಪಘಾತ ವಿಮೆ",
+          "hi": "दुर्घटना बीमा"
+        },
+        "health": {
+          "en": "Health insurance",
+          "kn": "ಆರೋಗ್ಯ ವಿಮೆ",
+          "hi": "स्वास्थ्य बीमा"
+        },
+        "unknown": {
+          "en": "I’m not sure",
+          "kn": "ನನಗೆ ಖಚಿತವಿಲ್ಲ",
+          "hi": "मुझे पक्का पता नहीं"
+        }
+      }
+    },
+    "resident": {
+      "label": {
+        "en": "Do you live in Karnataka?",
+        "kn": "ನೀವು ಕರ್ನಾಟಕದಲ್ಲಿ ವಾಸಿಸುತ್ತೀರಾ?",
+        "hi": "क्या आप कर्नाटक में रहते हैं?"
+      },
+      "options": {
+        "yes": {
+          "en": "Yes",
+          "kn": "ಹೌದು",
+          "hi": "हाँ"
+        },
+        "no": {
+          "en": "No",
+          "kn": "ಇಲ್ಲ",
+          "hi": "नहीं"
+        },
+        "unknown": {
+          "en": "I’m not sure",
+          "kn": "ನನಗೆ ಖಚಿತವಿಲ್ಲ",
+          "hi": "मुझे पक्का पता नहीं"
+        }
+      }
+    },
+    "worker": {
+      "label": {
+        "en": "Do you work in Karnataka?",
+        "kn": "ನೀವು ಕರ್ನಾಟಕದಲ್ಲಿ ಕೆಲಸ ಮಾಡುತ್ತೀರಾ?",
+        "hi": "क्या आप कर्नाटक में काम करते हैं?"
+      },
+      "options": {
+        "yes": {
+          "en": "Yes",
+          "kn": "ಹೌದು",
+          "hi": "हाँ"
+        },
+        "no": {
+          "en": "No",
+          "kn": "ಇಲ್ಲ",
+          "hi": "नहीं"
+        },
+        "unknown": {
+          "en": "I’m not sure",
+          "kn": "ನನಗೆ ಖಚಿತವಿಲ್ಲ",
+          "hi": "मुझे पक्का पता नहीं"
+        }
+      }
+    }
+  },
+  "schemes": [
+    {
+      "id": "life",
+      "version": 1,
+      "kind": "life",
+      "name": {
+        "en": "Canopy Life",
+        "kn": "ನೆರಳು ಜೀವ ವಿಮೆ",
+        "hi": "छाया जीवन"
+      },
+      "status": "demo",
+      "reviewed": "2026-12-01",
+      "overview": {
+        "text": {
+          "en": "Explore how a family protection benefit might be described.",
+          "kn": "ಕುಟುಂಬ ರಕ್ಷಣೆಯ ಪ್ರಯೋಜನವನ್ನು ಹೇಗೆ ವಿವರಿಸಬಹುದು ಎಂದು ತಿಳಿಯಿರಿ.",
+          "hi": "देखें कि पारिवारिक सुरक्षा लाभ कैसे समझाया जा सकता है।"
+        },
+        "evidence": "fixture"
+      },
+      "rule": {
+        "field": "age",
+        "op": "range",
+        "value": [
+          18,
+          60
+        ],
+        "text": {
+          "en": "Age 18–60",
+          "kn": "ವಯಸ್ಸು 18–60",
+          "hi": "उम्र 18–60"
+        },
+        "evidence": "fixture"
+      },
+      "premium": null,
+      "documents": [
+        {
+          "kind": "mandatory",
+          "text": {
+            "en": "For this exercise, age in years.",
+            "kn": "ಈ ಅಭ್ಯಾಸಕ್ಕೆ ವಯಸ್ಸು (ವರ್ಷಗಳಲ್ಲಿ).",
+            "hi": "इस अभ्यास के लिए उम्र (वर्षों में)।"
+          },
+          "evidence": "fixture"
+        }
+      ],
+      "steps": [
+        {
+          "text": {
+            "en": "Review the example conditions.",
+            "kn": "ಉದಾಹರಣೆಯ ಷರತ್ತುಗಳನ್ನು ಪರಿಶೀಲಿಸಿ.",
+            "hi": "उदाहरण की शर्तें जाँचें।"
+          },
+          "evidence": "fixture"
+        },
+        {
+          "text": {
+            "en": "Finish the exercise here. Applications are unavailable for fictional examples.",
+            "kn": "ಅಭ್ಯಾಸವನ್ನು ಇಲ್ಲಿಗೆ ಮುಗಿಸಿ. ಕಾಲ್ಪನಿಕ ಉದಾಹರಣೆಗೆ ಅರ್ಜಿ ಲಭ್ಯವಿಲ್ಲ.",
+            "hi": "अभ्यास यहीं पूरा करें। काल्पनिक उदाहरण के लिए आवेदन उपलब्ध नहीं है।"
+          },
+          "evidence": "fixture"
+        }
+      ],
+      "sources": [
+        {
+          "id": "fixture",
+          "title": {
+            "en": "Fictional training record",
+            "kn": "ಕಾಲ್ಪನಿಕ ಅಭ್ಯಾಸದ ದಾಖಲೆ",
+            "hi": "काल्पनिक अभ्यास रिकॉर्ड"
+          },
+          "url": null,
+          "passage": "Author-created synthetic exercise. No government source or entitlement."
+        }
+      ],
+      "application": null
+    },
+    {
+      "id": "accident",
+      "version": 1,
+      "kind": "accident",
+      "name": {
+        "en": "Step Accident",
+        "kn": "ಹೆಜ್ಜೆ ಅಪಘಾತ ವಿಮೆ",
+        "hi": "कदम दुर्घटना"
+      },
+      "status": "demo",
+      "reviewed": "2026-12-01",
+      "overview": {
+        "text": {
+          "en": "Explore a fictional accident cover with two possible location conditions.",
+          "kn": "ಎರಡು ಸ್ಥಳ ಷರತ್ತುಗಳಿರುವ ಕಾಲ್ಪನಿಕ ಅಪಘಾತ ವಿಮೆಯನ್ನು ನೋಡಿ.",
+          "hi": "स्थान की दो वैकल्पिक शर्तों वाला काल्पनिक दुर्घटना बीमा देखें।"
+        },
+        "evidence": "fixture"
+      },
+      "rule": {
+        "group": "all",
+        "items": [
+          {
+            "field": "age",
+            "op": "range",
+            "value": [
+              18,
+              70
+            ],
+            "text": {
+              "en": "Age 18–70",
+              "kn": "ವಯಸ್ಸು 18–70",
+              "hi": "उम्र 18–70"
+            },
+            "evidence": "fixture"
+          },
+          {
+            "group": "any",
+            "items": [
+              {
+                "field": "resident",
+                "op": "eq",
+                "value": "yes",
+                "text": {
+                  "en": "Lives in Karnataka",
+                  "kn": "ಕರ್ನಾಟಕದಲ್ಲಿ ವಾಸ",
+                  "hi": "कर्नाटक में निवास"
+                },
+                "evidence": "fixture"
+              },
+              {
+                "field": "worker",
+                "op": "eq",
+                "value": "yes",
+                "text": {
+                  "en": "Works in Karnataka",
+                  "kn": "ಕರ್ನಾಟಕದಲ್ಲಿ ಕೆಲಸ",
+                  "hi": "कर्नाटक में काम"
+                },
+                "evidence": "fixture"
+              }
+            ],
+            "evidence": "fixture"
+          }
+        ],
+        "evidence": "fixture"
+      },
+      "premium": null,
+      "documents": [
+        {
+          "kind": "mandatory",
+          "text": {
+            "en": "For this exercise, age in years.",
+            "kn": "ಈ ಅಭ್ಯಾಸಕ್ಕೆ ವಯಸ್ಸು (ವರ್ಷಗಳಲ್ಲಿ).",
+            "hi": "इस अभ्यास के लिए उम्र (वर्षों में)।"
+          },
+          "evidence": "fixture"
+        }
+      ],
+      "steps": [
+        {
+          "text": {
+            "en": "Review the example conditions.",
+            "kn": "ಉದಾಹರಣೆಯ ಷರತ್ತುಗಳನ್ನು ಪರಿಶೀಲಿಸಿ.",
+            "hi": "उदाहरण की शर्तें जाँचें।"
+          },
+          "evidence": "fixture"
+        },
+        {
+          "text": {
+            "en": "Finish the exercise here. Applications are unavailable for fictional examples.",
+            "kn": "ಅಭ್ಯಾಸವನ್ನು ಇಲ್ಲಿಗೆ ಮುಗಿಸಿ. ಕಾಲ್ಪನಿಕ ಉದಾಹರಣೆಗೆ ಅರ್ಜಿ ಲಭ್ಯವಿಲ್ಲ.",
+            "hi": "अभ्यास यहीं पूरा करें। काल्पनिक उदाहरण के लिए आवेदन उपलब्ध नहीं है।"
+          },
+          "evidence": "fixture"
+        }
+      ],
+      "sources": [
+        {
+          "id": "fixture",
+          "title": {
+            "en": "Fictional training record",
+            "kn": "ಕಾಲ್ಪನಿಕ ಅಭ್ಯಾಸದ ದಾಖಲೆ",
+            "hi": "काल्पनिक अभ्यास रिकॉर्ड"
+          },
+          "url": null,
+          "passage": "Author-created synthetic exercise. No government source or entitlement."
+        }
+      ],
+      "application": null
+    },
+    {
+      "id": "health",
+      "version": 1,
+      "kind": "health",
+      "name": {
+        "en": "Grove Health",
+        "kn": "ತೋಪು ಆರೋಗ್ಯ ವಿಮೆ",
+        "hi": "उपवन स्वास्थ्य"
+      },
+      "status": "demo",
+      "reviewed": "2026-12-01",
+      "overview": {
+        "text": {
+          "en": "Explore a fictional health cover for residents.",
+          "kn": "ನಿವಾಸಿಗಳಿಗೆ ಕಾಲ್ಪನಿಕ ಆರೋಗ್ಯ ವಿಮೆಯನ್ನು ನೋಡಿ.",
+          "hi": "निवासियों के लिए काल्पनिक स्वास्थ्य बीमा देखें।"
+        },
+        "evidence": "fixture"
+      },
+      "rule": {
+        "group": "all",
+        "items": [
+          {
+            "field": "age",
+            "op": "range",
+            "value": [
+              0,
+              80
+            ],
+            "text": {
+              "en": "Age 0–80",
+              "kn": "ವಯಸ್ಸು 0–80",
+              "hi": "उम्र 0–80"
+            },
+            "evidence": "fixture"
+          },
+          {
+            "field": "resident",
+            "op": "eq",
+            "value": "yes",
+            "text": {
+              "en": "Lives in Karnataka",
+              "kn": "ಕರ್ನಾಟಕದಲ್ಲಿ ವಾಸ",
+              "hi": "कर्नाटक में निवास"
+            },
+            "evidence": "fixture"
+          }
+        ],
+        "evidence": "fixture"
+      },
+      "premium": null,
+      "documents": [
+        {
+          "kind": "mandatory",
+          "text": {
+            "en": "For this exercise, age in years.",
+            "kn": "ಈ ಅಭ್ಯಾಸಕ್ಕೆ ವಯಸ್ಸು (ವರ್ಷಗಳಲ್ಲಿ).",
+            "hi": "इस अभ्यास के लिए उम्र (वर्षों में)।"
+          },
+          "evidence": "fixture"
+        }
+      ],
+      "steps": [
+        {
+          "text": {
+            "en": "Review the example conditions.",
+            "kn": "ಉದಾಹರಣೆಯ ಷರತ್ತುಗಳನ್ನು ಪರಿಶೀಲಿಸಿ.",
+            "hi": "उदाहरण की शर्तें जाँचें।"
+          },
+          "evidence": "fixture"
+        },
+        {
+          "text": {
+            "en": "Finish the exercise here. Applications are unavailable for fictional examples.",
+            "kn": "ಅಭ್ಯಾಸವನ್ನು ಇಲ್ಲಿಗೆ ಮುಗಿಸಿ. ಕಾಲ್ಪನಿಕ ಉದಾಹರಣೆಗೆ ಅರ್ಜಿ ಲಭ್ಯವಿಲ್ಲ.",
+            "hi": "अभ्यास यहीं पूरा करें। काल्पनिक उदाहरण के लिए आवेदन उपलब्ध नहीं है।"
+          },
+          "evidence": "fixture"
+        }
+      ],
+      "sources": [
+        {
+          "id": "fixture",
+          "title": {
+            "en": "Fictional training record",
+            "kn": "ಕಾಲ್ಪನಿಕ ಅಭ್ಯಾಸದ ದಾಖಲೆ",
+            "hi": "काल्पनिक अभ्यास रिकॉर्ड"
+          },
+          "url": null,
+          "passage": "Author-created synthetic exercise. No government source or entitlement."
+        }
+      ],
+      "application": null
+    }
+  ]
+}

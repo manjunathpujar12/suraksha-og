@@ -1,0 +1,1473 @@
+{
+  "questions": {
+    "type": {
+      "label": {
+        "en": "What protection are you looking for?",
+        "kn": "ನಿಮಗೆ ಯಾವ ರೀತಿಯ ವಿಮೆ ಬೇಕು?",
+        "hi": "आप किस तरह का बीमा खोज रहे हैं?"
+      },
+      "options": {
+        "life": {
+          "en": "Life insurance",
+          "kn": "ಜೀವ ವಿಮೆ",
+          "hi": "जीवन बीमा"
+        },
+        "accident": {
+          "en": "Accident insurance",
+          "kn": "ಅಪಘಾತ ವಿಮೆ",
+          "hi": "दुर्घटना बीमा"
+        },
+        "health": {
+          "en": "Health insurance",
+          "kn": "ಆರೋಗ್ಯ ವಿಮೆ",
+          "hi": "स्वास्थ्य बीमा"
+        },
+        "unknown": {
+          "en": "I’m not sure",
+          "kn": "ನನಗೆ ಖಚಿತವಿಲ್ಲ",
+          "hi": "मुझे पक्का पता नहीं"
+        },
+        "crop": {
+          "en": "Crop insurance",
+          "kn": "ಬೆಳೆ ವಿಮೆ",
+          "hi": "फसल बीमा"
+        }
+      }
+    },
+    "account": {
+      "label": {
+        "en": "Do you hold an individual account at a participating bank or post office? Do not enter any details.",
+        "kn": "ಭಾಗವಹಿಸುವ ಬ್ಯಾಂಕ್ ಅಥವಾ ಅಂಚೆ ಕಚೇರಿಯಲ್ಲಿ ನಿಮ್ಮ ವೈಯಕ್ತಿಕ ಖಾತೆ ಇದೆಯೇ? ಖಾತೆ ವಿವರ ನಮೂದಿಸಬೇಡಿ.",
+        "hi": "क्या सहभागी बैंक या डाकघर में आपका व्यक्तिगत खाता है? खाते का विवरण न लिखें।"
+      },
+      "options": {
+        "yes": {
+          "en": "Yes",
+          "kn": "ಹೌದು",
+          "hi": "हाँ"
+        },
+        "no": {
+          "en": "No",
+          "kn": "ಇಲ್ಲ",
+          "hi": "नहीं"
+        },
+        "unknown": {
+          "en": "I’m not sure",
+          "kn": "ನನಗೆ ಖಚಿತವಿಲ್ಲ",
+          "hi": "मुझे पक्का पता नहीं"
+        }
+      }
+    },
+    "renew": {
+      "label": {
+        "en": "Are you renewing an existing PMJJBY policy without a break?",
+        "kn": "ಈಗಿರುವ PMJJBY ಪಾಲಿಸಿಯನ್ನು ವಿರಾಮವಿಲ್ಲದೆ ನವೀಕರಿಸುತ್ತಿದ್ದೀರಾ?",
+        "hi": "क्या आप मौजूदा PMJJBY पॉलिसी लगातार नवीनीकृत कर रहे हैं?"
+      },
+      "options": {
+        "yes": {
+          "en": "Yes",
+          "kn": "ಹೌದು",
+          "hi": "हाँ"
+        },
+        "no": {
+          "en": "No",
+          "kn": "ಇಲ್ಲ",
+          "hi": "नहीं"
+        },
+        "unknown": {
+          "en": "I’m not sure",
+          "kn": "ನನಗೆ ಖಚಿತವಿಲ್ಲ",
+          "hi": "मुझे पक्का पता नहीं"
+        }
+      }
+    },
+    "citizen": {
+      "label": {
+        "en": "Are you an Indian citizen?",
+        "kn": "ನೀವು ಭಾರತೀಯ ನಾಗರಿಕರೇ?",
+        "hi": "क्या आप भारतीय नागरिक हैं?"
+      },
+      "options": {
+        "yes": {
+          "en": "Yes",
+          "kn": "ಹೌದು",
+          "hi": "हाँ"
+        },
+        "no": {
+          "en": "No",
+          "kn": "ಇಲ್ಲ",
+          "hi": "नहीं"
+        },
+        "unknown": {
+          "en": "I’m not sure",
+          "kn": "ನನಗೆ ಖಚಿತವಿಲ್ಲ",
+          "hi": "मुझे पक्का पता नहीं"
+        }
+      }
+    },
+    "listed": {
+      "label": {
+        "en": "Has the official service confirmed that your family is on the PM-JAY beneficiary list? If you have not checked, choose “I’m not sure”.",
+        "kn": "ನಿಮ್ಮ ಕುಟುಂಬ PM-JAY ಫಲಾನುಭವಿಗಳ ಪಟ್ಟಿಯಲ್ಲಿದೆ ಎಂದು ಅಧಿಕೃತ ಸೇವೆ ದೃಢಪಡಿಸಿದೆಯೇ? ಪರಿಶೀಲಿಸದಿದ್ದರೆ “ನನಗೆ ಖಚಿತವಿಲ್ಲ” ಆರಿಸಿ.",
+        "hi": "क्या आधिकारिक सेवा ने PM-JAY लाभार्थी सूची में आपके परिवार की पुष्टि की है? जाँच नहीं की है तो “मुझे पक्का पता नहीं” चुनें।"
+      },
+      "options": {
+        "yes": {
+          "en": "Yes",
+          "kn": "ಹೌದು",
+          "hi": "हाँ"
+        },
+        "no": {
+          "en": "No",
+          "kn": "ಇಲ್ಲ",
+          "hi": "नहीं"
+        },
+        "unknown": {
+          "en": "I’m not sure",
+          "kn": "ನನಗೆ ಖಚಿತವಿಲ್ಲ",
+          "hi": "मुझे पक्का पता नहीं"
+        }
+      }
+    },
+    "notifiedcrop": {
+      "label": {
+        "en": "Do you grow a crop notified for insurance in your area this season?",
+        "kn": "ಈ ಹಂಗಾಮಿನಲ್ಲಿ ನಿಮ್ಮ ಪ್ರದೇಶದಲ್ಲಿ ವಿಮೆಗೆ ಅಧಿಸೂಚಿತ ಬೆಳೆಯನ್ನು ಬೆಳೆಯುತ್ತೀರಾ?",
+        "hi": "क्या इस मौसम में आप अपने क्षेत्र में बीमा के लिए अधिसूचित फसल उगाते हैं?"
+      },
+      "options": {
+        "yes": {
+          "en": "Yes",
+          "kn": "ಹೌದು",
+          "hi": "हाँ"
+        },
+        "no": {
+          "en": "No",
+          "kn": "ಇಲ್ಲ",
+          "hi": "नहीं"
+        },
+        "unknown": {
+          "en": "I’m not sure",
+          "kn": "ನನಗೆ ಖಚಿತವಿಲ್ಲ",
+          "hi": "मुझे पक्का पता नहीं"
+        }
+      }
+    },
+    "maternalcare": {
+      "label": {
+        "en": "Are you looking for public-facility delivery care or treatment for a sick infant?",
+        "kn": "ಸರ್ಕಾರಿ ಆಸ್ಪತ್ರೆಯಲ್ಲಿ ಹೆರಿಗೆ ಅಥವಾ ಅಸ್ವಸ್ಥ ಶಿಶುವಿನ ಚಿಕಿತ್ಸೆ ಬೇಕೇ?",
+        "hi": "क्या आपको सरकारी संस्थान में प्रसव या बीमार शिशु के उपचार की जानकारी चाहिए?"
+      },
+      "options": {
+        "yes": {
+          "en": "Yes",
+          "kn": "ಹೌದು",
+          "hi": "हाँ"
+        },
+        "no": {
+          "en": "No",
+          "kn": "ಇಲ್ಲ",
+          "hi": "नहीं"
+        },
+        "unknown": {
+          "en": "I’m not sure",
+          "kn": "ನನಗೆ ಖಚಿತವಿಲ್ಲ",
+          "hi": "मुझे पक्का पता नहीं"
+        }
+      }
+    },
+    "karnataka": {
+      "label": {
+        "en": "Is the person seeking cover a Karnataka resident?",
+        "kn": "ರಕ್ಷಣೆ ಪಡೆಯುವವರು ಕರ್ನಾಟಕದ ನಿವಾಸಿಯೇ?",
+        "hi": "क्या सुरक्षा चाहने वाला व्यक्ति कर्नाटक का निवासी है?"
+      },
+      "options": {
+        "yes": {
+          "en": "Yes",
+          "kn": "ಹೌದು",
+          "hi": "हाँ"
+        },
+        "no": {
+          "en": "No",
+          "kn": "ಇಲ್ಲ",
+          "hi": "नहीं"
+        },
+        "unknown": {
+          "en": "I’m not sure",
+          "kn": "ನನಗೆ ಖಚಿತವಿಲ್ಲ",
+          "hi": "मुझे पक्का पता नहीं"
+        }
+      }
+    },
+    "keralalist": {
+      "label": {
+        "en": "Has the Kerala State Health Agency confirmed your family is in KASP?",
+        "kn": "ಕೇರಳ ರಾಜ್ಯ ಆರೋಗ್ಯ ಸಂಸ್ಥೆ ನಿಮ್ಮ ಕುಟುಂಬ KASP ಪಟ್ಟಿಯಲ್ಲಿದೆ ಎಂದು ದೃಢಪಡಿಸಿದೆಯೇ?",
+        "hi": "क्या केरल राज्य स्वास्थ्य एजेंसी ने KASP में आपके परिवार की पुष्टि की है?"
+      },
+      "options": {
+        "yes": {
+          "en": "Yes",
+          "kn": "ಹೌದು",
+          "hi": "हाँ"
+        },
+        "no": {
+          "en": "No",
+          "kn": "ಇಲ್ಲ",
+          "hi": "नहीं"
+        },
+        "unknown": {
+          "en": "I’m not sure",
+          "kn": "ನನಗೆ ಖಚಿತವಿಲ್ಲ",
+          "hi": "मुझे पक्का पता नहीं"
+        }
+      }
+    },
+    "cghs": {
+      "label": {
+        "en": "Does your department recognise you or your family member as a CGHS beneficiary?",
+        "kn": "ನಿಮ್ಮ ಇಲಾಖೆ ನಿಮ್ಮನ್ನು ಅಥವಾ ಕುಟುಂಬದ ಸದಸ್ಯರನ್ನು CGHS ಫಲಾನುಭವಿಯಾಗಿ ಗುರುತಿಸುತ್ತದೆಯೇ?",
+        "hi": "क्या आपका विभाग आपको या आपके परिवार के सदस्य को CGHS लाभार्थी मानता है?"
+      },
+      "options": {
+        "yes": {
+          "en": "Yes",
+          "kn": "ಹೌದು",
+          "hi": "हाँ"
+        },
+        "no": {
+          "en": "No",
+          "kn": "ಇಲ್ಲ",
+          "hi": "नहीं"
+        },
+        "unknown": {
+          "en": "I’m not sure",
+          "kn": "ನನಗೆ ಖಚಿತವಿಲ್ಲ",
+          "hi": "मुझे पक्का पता नहीं"
+        }
+      }
+    },
+    "esi": {
+      "label": {
+        "en": "Is the worker in employment covered by the Employees’ State Insurance scheme?",
+        "kn": "ಕಾರ್ಮಿಕರ ಉದ್ಯೋಗವು ನೌಕರರ ರಾಜ್ಯ ವಿಮಾ ಯೋಜನೆಯಡಿ ಬರುತ್ತದೆಯೇ?",
+        "hi": "क्या कर्मचारी का रोजगार कर्मचारी राज्य बीमा योजना के अंतर्गत है?"
+      },
+      "options": {
+        "yes": {
+          "en": "Yes",
+          "kn": "ಹೌದು",
+          "hi": "हाँ"
+        },
+        "no": {
+          "en": "No",
+          "kn": "ಇಲ್ಲ",
+          "hi": "नहीं"
+        },
+        "unknown": {
+          "en": "I’m not sure",
+          "kn": "ನನಗೆ ಖಚಿತವಿಲ್ಲ",
+          "hi": "मुझे पक्का पता नहीं"
+        }
+      }
+    }
+  },
+  "schemes": [
+    {
+      "id": "pmjjby",
+      "kind": "life",
+      "name": {
+        "en": "Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY)",
+        "kn": "ಪ್ರಧಾನ ಮಂತ್ರಿ ಜೀವನ ಜ್ಯೋತಿ ಬಿಮಾ ಯೋಜನೆ (PMJJBY)",
+        "hi": "प्रधानमंत्री जीवन ज्योति बीमा योजना (PMJJBY)"
+      },
+      "rule": {
+        "evidence": "rules",
+        "group": "all",
+        "items": [
+          {
+            "evidence": "rules",
+            "group": "any",
+            "items": [
+              {
+                "field": "age",
+                "op": "range",
+                "value": [
+                  18,
+                  50
+                ],
+                "evidence": "rules",
+                "text": {
+                  "en": "New entry at 18–50; the provider checks the upper age at the nearer birthday.",
+                  "kn": "ಹೊಸ ಪ್ರವೇಶ 18–50; ಗರಿಷ್ಠ ವಯಸ್ಸನ್ನು ಸಮೀಪದ ಜನ್ಮದಿನದ ಪ್ರಕಾರ ಸಂಸ್ಥೆ ಪರಿಶೀಲಿಸುತ್ತದೆ.",
+                  "hi": "नया प्रवेश 18–50; ऊपरी आयु निकटतम जन्मदिन के अनुसार जाँची जाती है।"
+                }
+              },
+              {
+                "evidence": "rules",
+                "group": "all",
+                "items": [
+                  {
+                    "field": "age",
+                    "op": "range",
+                    "value": [
+                      51,
+                      54
+                    ],
+                    "evidence": "rules",
+                    "text": {
+                      "en": "Age 51–54, renewal only; cover ends on attaining 55 under the official age rule.",
+                      "kn": "51–54 ವಯಸ್ಸಿನಲ್ಲಿ ನವೀಕರಣ ಮಾತ್ರ; ಅಧಿಕೃತ ವಯೋನಿಯಮದಂತೆ 55ಕ್ಕೆ ರಕ್ಷಣೆ ಮುಗಿಯುತ್ತದೆ.",
+                      "hi": "51–54 वर्ष में केवल नवीनीकरण; आधिकारिक आयु नियम के अनुसार 55 पर सुरक्षा समाप्त होती है।"
+                    }
+                  },
+                  {
+                    "field": "renew",
+                    "op": "eq",
+                    "value": "yes",
+                    "evidence": "rules",
+                    "text": {
+                      "en": "Existing cover renewed continuously",
+                      "kn": "ಈಗಿರುವ ರಕ್ಷಣೆಯ ನಿರಂತರ ನವೀಕರಣ",
+                      "hi": "मौजूदा सुरक्षा का लगातार नवीनीकरण"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "account",
+            "op": "eq",
+            "value": "yes",
+            "evidence": "rules",
+            "text": {
+              "en": "Participating individual account",
+              "kn": "ಭಾಗವಹಿಸುವ ಸಂಸ್ಥೆಯಲ್ಲಿ ವೈಯಕ್ತಿಕ ಖಾತೆ",
+              "hi": "सहभागी संस्था में व्यक्तिगत खाता"
+            }
+          }
+        ]
+      },
+      "sources": [
+        {
+          "id": "info",
+          "url": "https://financialservices.gov.in/pmjjby",
+          "title": {
+            "en": "Finance Ministry FAQ",
+            "kn": "ಹಣಕಾಸು ಸಚಿವಾಲಯದ ಪ್ರಶ್ನೋತ್ತರ",
+            "hi": "वित्त मंत्रालय के प्रश्नोत्तर"
+          },
+          "passage": "Benefits, premium, enrolment and termination sections. Members enrol via one participating account with consent to an annual debit. Full-year life premium ₹436, death benefit ₹2 lakh; first entry may use the published quarterly schedule."
+        },
+        {
+          "id": "form",
+          "url": "https://jansuraksha.gov.in/Files/PMJJBY/English/applicationform.pdf",
+          "title": {
+            "en": "Official consent and enrolment form",
+            "kn": "ಅಧಿಕೃತ ಸಮ್ಮತಿ ಮತ್ತು ನೋಂದಣಿ ನಮೂನೆ",
+            "hi": "आधिकारिक सहमति और नामांकन प्रपत्र"
+          },
+          "passage": "Consent, nominee and identity sections; acknowledgement issued by the branch."
+        },
+        {
+          "id": "rules",
+          "url": "https://jansuraksha.gov.in/Files/PMJJBY/ENGLISH/Rules.pdf",
+          "title": {
+            "en": "Revised scheme rules",
+            "kn": "ಪರಿಷ್ಕೃತ ಯೋಜನಾ ನಿಯಮಗಳು",
+            "hi": "संशोधित योजना नियम"
+          },
+          "passage": "Clauses 2–7 and 9: entry ages, renewal limit, premium schedule and 30-day non-accidental death restriction."
+        }
+      ],
+      "overview": {
+        "evidence": "rules",
+        "text": {
+          "en": "₹2 lakh life cover on death, subject to the policy terms.",
+          "kn": "ಪಾಲಿಸಿ ಷರತ್ತುಗಳಿಗೆ ಒಳಪಟ್ಟು ಮರಣದ ಸಂದರ್ಭದಲ್ಲಿ ₹2 ಲಕ್ಷ ಜೀವ ವಿಮೆ.",
+          "hi": "पॉलिसी की शर्तों के अधीन मृत्यु पर ₹2 लाख का जीवन बीमा।"
+        }
+      },
+      "notes": [
+        {
+          "evidence": "rules",
+          "text": {
+            "en": "For a new enrolment or re-entry, non-accidental death during the first 30 days is excluded.",
+            "kn": "ಮೊದಲ ನೋಂದಣಿ ಅಥವಾ ಮರುಪ್ರವೇಶದ ಮೊದಲ 30 ದಿನಗಳಲ್ಲಿ ಅಪಘಾತವಲ್ಲದ ಮರಣಕ್ಕೆ ರಕ್ಷಣೆ ಇಲ್ಲ.",
+            "hi": "पहली बार जुड़ने या दोबारा प्रवेश के शुरुआती 30 दिनों में गैर-दुर्घटनात्मक मृत्यु शामिल नहीं है।"
+          }
+        },
+        {
+          "evidence": "rules",
+          "text": {
+            "en": "First entry: Jun–Aug ₹436, Sep–Nov ₹342, Dec–Feb ₹228, Mar–May ₹114. Full annual renewal premium ₹436.",
+            "kn": "ಮೊದಲ ಪ್ರವೇಶ: ಜೂನ್–ಆಗಸ್ಟ್ ₹436, ಸೆಪ್ಟೆಂಬರ್–ನವೆಂಬರ್ ₹342, ಡಿಸೆಂಬರ್–ಫೆಬ್ರವರಿ ₹228, ಮಾರ್ಚ್–ಮೇ ₹114. ವಾರ್ಷಿಕ ನವೀಕರಣ ₹436.",
+            "hi": "पहला प्रवेश: जून–अगस्त ₹436, सितंबर–नवंबर ₹342, दिसंबर–फरवरी ₹228, मार्च–मई ₹114। वार्षिक नवीनीकरण ₹436।"
+          }
+        }
+      ],
+      "premium": {
+        "paise": 43600,
+        "frequency": "annual",
+        "evidence": "rules"
+      },
+      "application": "https://jansuraksha.gov.in/Files/PMJJBY/English/applicationform.pdf",
+      "documents": [
+        {
+          "kind": "mandatory",
+          "evidence": "form",
+          "text": {
+            "en": "Consent/debit authorisation and identity information for the provider.",
+            "kn": "ಸಂಸ್ಥೆಗೆ ಸಮ್ಮತಿ, ಖಾತೆಯಿಂದ ಕಂತು ಕಡಿತದ ಅನುಮತಿ ಮತ್ತು ಗುರುತಿನ ಮಾಹಿತಿ.",
+            "hi": "प्रदाता के लिए सहमति, खाते से कटौती की अनुमति और पहचान संबंधी जानकारी।"
+          }
+        },
+        {
+          "kind": "conditional",
+          "evidence": "form",
+          "text": {
+            "en": "Guardian details if the nominee is a minor.",
+            "kn": "ನಾಮನಿರ್ದೇಶಿತರು ಅಪ್ರಾಪ್ತರಾಗಿದ್ದರೆ ಪಾಲಕರ ವಿವರ.",
+            "hi": "नामित व्यक्ति नाबालिग हो तो अभिभावक का विवरण।"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "evidence": "info",
+          "text": {
+            "en": "Contact your participating bank or post office and confirm the age cutoff and account status.",
+            "kn": "ಭಾಗವಹಿಸುವ ಬ್ಯಾಂಕ್ ಅಥವಾ ಅಂಚೆ ಕಚೇರಿಯಲ್ಲಿ ವಯೋಮಿತಿ ಮತ್ತು ಖಾತೆಯ ಸ್ಥಿತಿ ಪರಿಶೀಲಿಸಿ.",
+            "hi": "सहभागी बैंक या डाकघर से आयु सीमा और खाते की स्थिति जाँचें।"
+          }
+        },
+        {
+          "evidence": "form",
+          "text": {
+            "en": "Submit the official consent form to the provider for one account and authorise auto-debit. Keep the acknowledgement.",
+            "kn": "ಒಂದು ಖಾತೆಗೆ ಅಧಿಕೃತ ಸಮ್ಮತಿ ನಮೂನೆಯನ್ನು ಸಂಸ್ಥೆಗೆ ಸಲ್ಲಿಸಿ, ಕಂತು ಕಡಿತಕ್ಕೆ ಅನುಮತಿ ನೀಡಿ. ಸ್ವೀಕೃತಿ ಪತ್ರ ಉಳಿಸಿ.",
+            "hi": "एक खाते के लिए आधिकारिक सहमति प्रपत्र प्रदाता को दें और स्वतः कटौती की अनुमति दें। पावती रखें।"
+          }
+        }
+      ],
+      "version": 2,
+      "status": "published",
+      "reviewed": "2026-12-01",
+      "jurisdiction": "Central",
+      "scheme_status": "active",
+      "department": {
+        "en": "Department of Financial Services",
+        "kn": "ಹಣಕಾಸು ಸೇವೆಗಳ ಇಲಾಖೆ",
+        "hi": "वित्तीय सेवा विभाग"
+      },
+      "tags": [],
+      "application_mode": "form"
+    },
+    {
+      "id": "pmsby",
+      "kind": "accident",
+      "name": {
+        "en": "Pradhan Mantri Suraksha Bima Yojana (PMSBY)",
+        "kn": "ಪ್ರಧಾನ ಮಂತ್ರಿ ಸುರಕ್ಷಾ ಬಿಮಾ ಯೋಜನೆ (PMSBY)",
+        "hi": "प्रधानमंत्री सुरक्षा बीमा योजना (PMSBY)"
+      },
+      "rule": {
+        "evidence": "info",
+        "group": "all",
+        "items": [
+          {
+            "field": "age",
+            "op": "range",
+            "value": [
+              18,
+              69
+            ],
+            "evidence": "info",
+            "text": {
+              "en": "Entry starts at 18. Cover ends on attaining 70 using the nearer-birthday rule; confirm the cutoff with the branch.",
+              "kn": "18ರಿಂದ ಪ್ರವೇಶ. ಸಮೀಪದ ಜನ್ಮದಿನದ ಪ್ರಕಾರ 70ಕ್ಕೆ ರಕ್ಷಣೆ ಮುಗಿಯುತ್ತದೆ; ಶಾಖೆಯಲ್ಲಿ ದಿನಾಂಕ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.",
+              "hi": "प्रवेश 18 से। निकटतम जन्मदिन नियम के अनुसार 70 पर सुरक्षा समाप्त होती है। शाखा से अंतिम तारीख जाँचें।"
+            }
+          },
+          {
+            "field": "account",
+            "op": "eq",
+            "value": "yes",
+            "evidence": "info",
+            "text": {
+              "en": "Participating individual account",
+              "kn": "ಭಾಗವಹಿಸುವ ಸಂಸ್ಥೆಯಲ್ಲಿ ವೈಯಕ್ತಿಕ ಖಾತೆ",
+              "hi": "सहभागी संस्था में व्यक्तिगत खाता"
+            }
+          }
+        ]
+      },
+      "sources": [
+        {
+          "id": "info",
+          "url": "https://financialservices.gov.in/pmsby",
+          "title": {
+            "en": "Finance Ministry FAQ",
+            "kn": "ಹಣಕಾಸು ಸಚಿವಾಲಯದ ಪ್ರಶ್ನೋತ್ತರ",
+            "hi": "वित्त मंत्रालय के प्रश्नोत्तर"
+          },
+          "passage": "Benefits, premium, enrolment and termination sections. Members enrol via one participating account with consent to an annual debit. ₹20 per year. Specified accidental death/disability benefits; risk begins at debit. Cover ends at 70 (nearer birthday). The FAQ excludes suicide and hospital expense reimbursement."
+        },
+        {
+          "id": "form",
+          "url": "https://www.jansuraksha.gov.in/Files/PMSBY/English/ApplicationForm.pdf",
+          "title": {
+            "en": "Official consent and enrolment form",
+            "kn": "ಅಧಿಕೃತ ಸಮ್ಮತಿ ಮತ್ತು ನೋಂದಣಿ ನಮೂನೆ",
+            "hi": "आधिकारिक सहमति और नामांकन प्रपत्र"
+          },
+          "passage": "Consent, nominee and identity sections; acknowledgement issued by the branch."
+        }
+      ],
+      "overview": {
+        "evidence": "form",
+        "text": {
+          "en": "Accidental death or specified permanent total disability: ₹2 lakh. Specified permanent partial disability: ₹1 lakh. The form defines the qualifying loss of sight or use of limbs.",
+          "kn": "ಅಪಘಾತದಿಂದ ಮರಣ ಅಥವಾ ನಿಗದಿತ ಶಾಶ್ವತ ಪೂರ್ಣ ಅಂಗವೈಕಲ್ಯಕ್ಕೆ ₹2 ಲಕ್ಷ. ನಿಗದಿತ ಶಾಶ್ವತ ಭಾಗಶಃ ಅಂಗವೈಕಲ್ಯಕ್ಕೆ ₹1 ಲಕ್ಷ. ದೃಷ್ಟಿ ಅಥವಾ ಅಂಗಗಳ ಬಳಕೆಯ ನಷ್ಟದ ಷರತ್ತುಗಳನ್ನು ನಮೂನೆಯಲ್ಲಿ ನೋಡಿ.",
+          "hi": "दुर्घटना से मृत्यु या निर्दिष्ट स्थायी पूर्ण दिव्यांगता पर ₹2 लाख। निर्दिष्ट स्थायी आंशिक दिव्यांगता पर ₹1 लाख। दृष्टि या अंग के उपयोग की हानि की परिभाषा प्रपत्र में देखें।"
+        }
+      },
+      "notes": [
+        {
+          "evidence": "info",
+          "text": {
+            "en": "Suicide is excluded. Hospitalisation expenses are not reimbursed. Cover starts when the premium is debited.",
+            "kn": "ಆತ್ಮಹತ್ಯೆ ಒಳಪಡುವುದಿಲ್ಲ. ಆಸ್ಪತ್ರೆಯ ವೆಚ್ಚ ಮರುಪಾವತಿ ಆಗುವುದಿಲ್ಲ. ಕಂತು ಕಡಿತವಾದಾಗ ರಕ್ಷಣೆ ಆರಂಭವಾಗುತ್ತದೆ.",
+            "hi": "आत्महत्या शामिल नहीं है। अस्पताल खर्च की प्रतिपूर्ति नहीं होती। प्रीमियम कटने पर सुरक्षा शुरू होती है।"
+          }
+        }
+      ],
+      "premium": {
+        "paise": 2000,
+        "frequency": "annual",
+        "evidence": "info"
+      },
+      "application": "https://www.jansuraksha.gov.in/Files/PMSBY/English/ApplicationForm.pdf",
+      "documents": [
+        {
+          "kind": "mandatory",
+          "evidence": "form",
+          "text": {
+            "en": "Consent/debit authorisation and identity information for the provider.",
+            "kn": "ಸಂಸ್ಥೆಗೆ ಸಮ್ಮತಿ, ಖಾತೆಯಿಂದ ಕಂತು ಕಡಿತದ ಅನುಮತಿ ಮತ್ತು ಗುರುತಿನ ಮಾಹಿತಿ.",
+            "hi": "प्रदाता के लिए सहमति, खाते से कटौती की अनुमति और पहचान संबंधी जानकारी।"
+          }
+        },
+        {
+          "kind": "conditional",
+          "evidence": "form",
+          "text": {
+            "en": "Guardian details if the nominee is a minor.",
+            "kn": "ನಾಮನಿರ್ದೇಶಿತರು ಅಪ್ರಾಪ್ತರಾಗಿದ್ದರೆ ಪಾಲಕರ ವಿವರ.",
+            "hi": "नामित व्यक्ति नाबालिग हो तो अभिभावक का विवरण।"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "evidence": "info",
+          "text": {
+            "en": "Contact your participating bank or post office and confirm the age cutoff and account status.",
+            "kn": "ಭಾಗವಹಿಸುವ ಬ್ಯಾಂಕ್ ಅಥವಾ ಅಂಚೆ ಕಚೇರಿಯಲ್ಲಿ ವಯೋಮಿತಿ ಮತ್ತು ಖಾತೆಯ ಸ್ಥಿತಿ ಪರಿಶೀಲಿಸಿ.",
+            "hi": "सहभागी बैंक या डाकघर से आयु सीमा और खाते की स्थिति जाँचें।"
+          }
+        },
+        {
+          "evidence": "form",
+          "text": {
+            "en": "Submit the official consent form to the provider for one account and authorise auto-debit. Keep the acknowledgement.",
+            "kn": "ಒಂದು ಖಾತೆಗೆ ಅಧಿಕೃತ ಸಮ್ಮತಿ ನಮೂನೆಯನ್ನು ಸಂಸ್ಥೆಗೆ ಸಲ್ಲಿಸಿ, ಕಂತು ಕಡಿತಕ್ಕೆ ಅನುಮತಿ ನೀಡಿ. ಸ್ವೀಕೃತಿ ಪತ್ರ ಉಳಿಸಿ.",
+            "hi": "एक खाते के लिए आधिकारिक सहमति प्रपत्र प्रदाता को दें और स्वतः कटौती की अनुमति दें। पावती रखें।"
+          }
+        }
+      ],
+      "version": 2,
+      "status": "published",
+      "reviewed": "2026-12-01",
+      "jurisdiction": "Central",
+      "scheme_status": "active",
+      "department": {
+        "en": "Department of Financial Services",
+        "kn": "ಹಣಕಾಸು ಸೇವೆಗಳ ಇಲಾಖೆ",
+        "hi": "वित्तीय सेवा विभाग"
+      },
+      "tags": [],
+      "application_mode": "form"
+    },
+    {
+      "id": "pmjay",
+      "name": {
+        "en": "Ayushman Bharat PM-JAY",
+        "kn": "ಆಯುಷ್ಮಾನ್ ಭಾರತ್ PM-JAY",
+        "hi": "आयुष्मान भारत PM-JAY"
+      },
+      "kind": "health",
+      "rule": {
+        "evidence": "health",
+        "group": "any",
+        "items": [
+          {
+            "evidence": "senior",
+            "group": "all",
+            "items": [
+              {
+                "field": "age",
+                "op": "range",
+                "value": [
+                  70,
+                  125
+                ],
+                "evidence": "senior",
+                "text": {
+                  "en": "Age 70 or older",
+                  "kn": "70 ವರ್ಷ ಅಥವಾ ಹೆಚ್ಚು",
+                  "hi": "70 वर्ष या अधिक"
+                }
+              },
+              {
+                "field": "citizen",
+                "op": "eq",
+                "value": "yes",
+                "evidence": "senior",
+                "text": {
+                  "en": "Indian citizen",
+                  "kn": "ಭಾರತೀಯ ನಾಗರಿಕ",
+                  "hi": "भारतीय नागरिक"
+                }
+              }
+            ]
+          },
+          {
+            "field": "listed",
+            "op": "eq",
+            "value": "yes",
+            "evidence": "health",
+            "text": {
+              "en": "Family entitlement confirmed by the official service",
+              "kn": "ಅಧಿಕೃತ ಸೇವೆಯಿಂದ ಕುಟುಂಬದ ಅರ್ಹತೆ ದೃಢಪಟ್ಟಿದೆ",
+              "hi": "आधिकारिक सेवा से परिवार की पात्रता की पुष्टि"
+            }
+          }
+        ]
+      },
+      "overview": {
+        "evidence": "health",
+        "text": {
+          "en": "Up to ₹5 lakh per eligible family per year for covered secondary and tertiary hospital care. Household entitlement includes specified vulnerable families and expanded groups such as ASHA and Anganwadi worker/helper families.",
+          "kn": "ಅರ್ಹ ಕುಟುಂಬಕ್ಕೆ ವರ್ಷಕ್ಕೆ ₹5 ಲಕ್ಷದವರೆಗೆ ನಿಗದಿತ ದ್ವಿತೀಯ ಮತ್ತು ತೃತೀಯ ಹಂತದ ಆಸ್ಪತ್ರೆ ಚಿಕಿತ್ಸೆ. ನಿಗದಿತ ದುರ್ಬಲ ಕುಟುಂಬಗಳು, ಆಶಾ ಮತ್ತು ಅಂಗನವಾಡಿ ಕಾರ್ಯಕರ್ತರ ಹಾಗೂ ಸಹಾಯಕರ ಕುಟುಂಬಗಳಂತಹ ವಿಸ್ತರಿತ ಗುಂಪುಗಳು ಸೇರಿವೆ.",
+          "hi": "पात्र परिवार को शामिल द्वितीयक और तृतीयक अस्पताल उपचार के लिए सालाना ₹5 लाख तक। निर्दिष्ट वंचित परिवारों के साथ आशा और आंगनवाड़ी कार्यकर्ता व सहायिका परिवार जैसे विस्तारित समूह शामिल हैं।"
+        }
+      },
+      "premium": {
+        "paise": 0,
+        "frequency": "annual",
+        "evidence": "packages"
+      },
+      "sources": [
+        {
+          "id": "health",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2294278",
+          "title": {
+            "en": "Health Ministry scheme update",
+            "kn": "ಆರೋಗ್ಯ ಸಚಿವಾಲಯದ ಯೋಜನಾ ಮಾಹಿತಿ",
+            "hi": "स्वास्थ्य मंत्रालय की योजना जानकारी"
+          },
+          "passage": "4 August 2026 update: family hospitalisation limit, vulnerable families, worker-family expansions and the separate senior route."
+        },
+        {
+          "id": "senior",
+          "url": "https://nha.gov.in/img/resources/English_FAQs_related_to_the_benefits_for_senior_citizens.pdf",
+          "title": {
+            "en": "NHA senior citizen FAQ",
+            "kn": "ಹಿರಿಯ ನಾಗರಿಕರಿಗಾಗಿ NHA ಪ್ರಶ್ನೋತ್ತರ",
+            "hi": "वरिष्ठ नागरिकों के लिए NHA प्रश्नोत्तर"
+          },
+          "passage": "Questions 1–5 and 9–18 address Indian citizens aged 70+, e-KYC, official portal, family sharing, senior top-up and other government schemes."
+        },
+        {
+          "id": "packages",
+          "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=153181&lang=1&reg=3",
+          "title": {
+            "en": "Government funding and package benefits",
+            "kn": "ಸರ್ಕಾರಿ ಅನುದಾನ ಮತ್ತು ಚಿಕಿತ್ಸಾ ಸೌಲಭ್ಯಗಳು",
+            "hi": "सरकारी वित्तपोषण और उपचार पैकेज"
+          },
+          "passage": "Government-financed assurance; empanelled hospitals and pre-existing conditions from day one."
+        },
+        {
+          "id": "outpatient",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2065611&lang=2&reg=48",
+          "title": {
+            "en": "Health Ministry coverage clarification",
+            "kn": "ಆರೋಗ್ಯ ಸಚಿವಾಲಯದ ವ್ಯಾಪ್ತಿ ಸ್ಪಷ್ಟೀಕರಣ",
+            "hi": "स्वास्थ्य मंत्रालय का कवरेज स्पष्टीकरण"
+          },
+          "passage": "The ministry distinguishes covered inpatient care from outpatient services."
+        },
+        {
+          "id": "portal",
+          "url": "https://beneficiary.nha.gov.in/",
+          "title": {
+            "en": "NHA beneficiary portal",
+            "kn": "NHA ಫಲಾನುಭವಿ ಪೋರ್ಟಲ್",
+            "hi": "NHA लाभार्थी पोर्टल"
+          },
+          "passage": "Official destination identified by NHA senior FAQ question 9. Individual portal records require official verification."
+        }
+      ],
+      "application": "https://beneficiary.nha.gov.in/",
+      "notes": [
+        {
+          "evidence": "packages",
+          "text": {
+            "en": "Pre-existing conditions are included from day one for covered packages at empanelled hospitals.",
+            "kn": "ಪಟ್ಟಿಯ ಆಸ್ಪತ್ರೆಗಳಲ್ಲಿ ಒಳಗೊಂಡ ಚಿಕಿತ್ಸಾ ಪ್ಯಾಕೇಜುಗಳಿಗೆ ಮೊದಲ ದಿನದಿಂದಲೇ ಹಿಂದಿನ ಕಾಯಿಲೆಗಳು ಒಳಪಡುತ್ತವೆ.",
+            "hi": "सूचीबद्ध अस्पतालों में शामिल उपचार पैकेजों के लिए पहले से मौजूद रोग पहले दिन से शामिल हैं।"
+          }
+        },
+        {
+          "evidence": "outpatient",
+          "text": {
+            "en": "Routine outpatient visits fall outside the hospitalisation scheme.",
+            "kn": "ಸಾಮಾನ್ಯ ಹೊರರೋಗಿ ಭೇಟಿಗಳು ಈ ಆಸ್ಪತ್ರೆ ದಾಖಲಾತಿ ಯೋಜನೆಯ ವ್ಯಾಪ್ತಿಗೆ ಬರುವುದಿಲ್ಲ.",
+            "hi": "सामान्य बाह्य रोगी परामर्श इस अस्पताल भर्ती योजना के दायरे से बाहर है।"
+          }
+        },
+        {
+          "evidence": "senior",
+          "text": {
+            "en": "In existing PM-JAY families, the additional ₹5 lakh is shared by eligible members aged 70+. Seniors with CGHS and certain other public schemes must choose a scheme; confirm before changing cover.",
+            "kn": "ಈಗಾಗಲೇ PM-JAY ಹೊಂದಿರುವ ಕುಟುಂಬಗಳಲ್ಲಿ ಹೆಚ್ಚುವರಿ ₹5 ಲಕ್ಷವನ್ನು 70 ವರ್ಷ ಅಥವಾ ಹೆಚ್ಚಿನ ವಯಸ್ಸಿನ ಅರ್ಹ ಸದಸ್ಯರು ಹಂಚಿಕೊಳ್ಳುತ್ತಾರೆ. CGHS ಅಥವಾ ಕೆಲವು ಸರ್ಕಾರಿ ಯೋಜನೆಗಳಿದ್ದರೆ ಒಂದನ್ನು ಆರಿಸಬೇಕು; ಬದಲಿಸುವ ಮುನ್ನ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.",
+            "hi": "पहले से PM-JAY परिवार में अतिरिक्त ₹5 लाख पात्र 70 वर्ष या अधिक आयु के सदस्यों के बीच साझा हैं। CGHS जैसी कुछ सरकारी योजनाओं वाले वरिष्ठों को विकल्प चुनना होता है। बदलने से पहले पुष्टि करें।"
+          }
+        }
+      ],
+      "documents": [
+        {
+          "kind": "conditional",
+          "evidence": "senior",
+          "text": {
+            "en": "For senior enrolment, NHA requires Aadhaar-based e-KYC at the official service. Do not enter identifiers here.",
+            "kn": "ಹಿರಿಯರ ನೋಂದಣಿಗೆ ಅಧಿಕೃತ ಸೇವೆಯಲ್ಲಿ ಆಧಾರ್ ಆಧಾರಿತ e-KYC ಅಗತ್ಯ. ಇಲ್ಲಿ ಗುರುತಿನ ಸಂಖ್ಯೆ ನೀಡಬೇಡಿ.",
+            "hi": "वरिष्ठ नामांकन के लिए आधिकारिक सेवा पर आधार आधारित e-KYC आवश्यक है। यहाँ पहचान संख्या न दें।"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "evidence": "senior",
+          "text": {
+            "en": "Use the official beneficiary portal to check your household record or select the age-70+ enrolment route.",
+            "kn": "ಕುಟುಂಬದ ದಾಖಲೆ ಪರಿಶೀಲಿಸಲು ಅಥವಾ 70+ ನೋಂದಣಿಗೆ ಅಧಿಕೃತ ಫಲಾನುಭವಿ ಪೋರ್ಟಲ್ ಬಳಸಿ.",
+            "hi": "परिवार का रिकॉर्ड जाँचने या 70+ नामांकन के लिए आधिकारिक लाभार्थी पोर्टल खोलें।"
+          }
+        },
+        {
+          "evidence": "packages",
+          "text": {
+            "en": "Check the treatment package and empanelled hospital before admission.",
+            "kn": "ದಾಖಲಾಗುವ ಮುನ್ನ ಚಿಕಿತ್ಸಾ ಪ್ಯಾಕೇಜ್ ಮತ್ತು ಪಟ್ಟಿಯ ಆಸ್ಪತ್ರೆಯನ್ನು ಪರಿಶೀಲಿಸಿ.",
+            "hi": "भर्ती से पहले उपचार पैकेज और सूचीबद्ध अस्पताल की पुष्टि करें।"
+          }
+        }
+      ],
+      "version": 2,
+      "status": "published",
+      "reviewed": "2026-12-01",
+      "jurisdiction": "Central",
+      "scheme_status": "active",
+      "department": {
+        "en": "Ministry of Health and Family Welfare",
+        "kn": "ಆರೋಗ್ಯ ಮತ್ತು ಕುಟುಂಬ ಕಲ್ಯಾಣ ಸಚಿವಾಲಯ",
+        "hi": "स्वास्थ्य एवं परिवार कल्याण मंत्रालय"
+      },
+      "tags": [
+        "senior",
+        "worker",
+        "child"
+      ],
+      "application_mode": "portal"
+    },
+    {
+      "id": "pmfby",
+      "version": 1,
+      "status": "published",
+      "scheme_status": "active",
+      "reviewed": "2026-12-03",
+      "kind": "crop",
+      "jurisdiction": "Central",
+      "tags": [
+        "farmer"
+      ],
+      "department": {
+        "en": "Ministry of Agriculture and Farmers Welfare",
+        "kn": "ಕೃಷಿ ಮತ್ತು ರೈತರ ಕಲ್ಯಾಣ ಸಚಿವಾಲಯ",
+        "hi": "कृषि एवं किसान कल्याण मंत्रालय"
+      },
+      "name": {
+        "en": "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+        "kn": "ಪ್ರಧಾನ ಮಂತ್ರಿ ಫಸಲ್ ಬಿಮಾ ಯೋಜನೆ (PMFBY)",
+        "hi": "प्रधानमंत्री फसल बीमा योजना (PMFBY)"
+      },
+      "overview": {
+        "text": {
+          "en": "Insurance against specified crop losses in notified areas and seasons. The season notification sets the covered crop and risks.",
+          "kn": "ಅಧಿಸೂಚಿತ ಪ್ರದೇಶ ಮತ್ತು ಹಂಗಾಮಿನಲ್ಲಿ ನಿಗದಿತ ಬೆಳೆ ನಷ್ಟಕ್ಕೆ ವಿಮೆ. ಯಾವ ಬೆಳೆ ಮತ್ತು ಅಪಾಯ ಒಳಪಡುತ್ತದೆ ಎಂಬುದು ಹಂಗಾಮಿನ ಅಧಿಸೂಚನೆಯಲ್ಲಿದೆ.",
+          "hi": "अधिसूचित क्षेत्र और मौसम में निर्दिष्ट फसल हानि का बीमा। शामिल फसल और जोखिम मौसमी अधिसूचना से जाँचें।"
+        },
+        "evidence": "guide"
+      },
+      "rule": {
+        "field": "notifiedcrop",
+        "op": "eq",
+        "value": "yes",
+        "text": {
+          "en": "Cultivates a notified crop in its notified area this season; tenants and sharecroppers can also apply with applicable evidence.",
+          "kn": "ಈ ಹಂಗಾಮಿನಲ್ಲಿ ಅಧಿಸೂಚಿತ ಪ್ರದೇಶದಲ್ಲಿ ಅಧಿಸೂಚಿತ ಬೆಳೆ ಬೆಳೆಯುತ್ತಾರೆ; ಅಗತ್ಯ ಪುರಾವೆಯೊಂದಿಗೆ ಗೇಣಿದಾರರೂ ಅರ್ಜಿ ಸಲ್ಲಿಸಬಹುದು.",
+          "hi": "इस मौसम में अधिसूचित क्षेत्र में अधिसूचित फसल उगाते हैं। किरायेदार और बटाईदार भी लागू प्रमाण देकर आवेदन कर सकते हैं।"
+        },
+        "evidence": "guide"
+      },
+      "sources": [
+        {
+          "id": "guide",
+          "url": "https://pmfby.gov.in/pdf/Revamped%20OGs_Final.pdf",
+          "title": {
+            "en": "Official programme guidance",
+            "kn": "ಅಧಿಕೃತ ಯೋಜನಾ ಮಾಹಿತಿ",
+            "hi": "आधिकारिक कार्यक्रम मार्गदर्शन"
+          },
+          "passage": "Section 3: farmers with insurable interest in notified crops/areas; documentation varies for tenants."
+        },
+        {
+          "id": "rate",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2237736",
+          "title": {
+            "en": "Official programme guidance",
+            "kn": "ಅಧಿಕೃತ ಯೋಜನಾ ಮಾಹಿತಿ",
+            "hi": "आधिकारिक कार्यक्रम मार्गदर्शन"
+          },
+          "passage": "10 March 2026: farmer premium caps as a proportion of sum insured vary by crop and season."
+        },
+        {
+          "id": "portal",
+          "url": "https://pmfby.gov.in/",
+          "title": {
+            "en": "Official programme guidance",
+            "kn": "ಅಧಿಕೃತ ಯೋಜನಾ ಮಾಹಿತಿ",
+            "hi": "आधिकारिक कार्यक्रम मार्गदर्शन"
+          },
+          "passage": "National crop insurance portal."
+        },
+        {
+          "id": "tracking",
+          "url": "https://pmfby.gov.in/status",
+          "title": {
+            "en": "Official application status",
+            "kn": "ಅಧಿಕೃತ ಅರ್ಜಿ ಸ್ಥಿತಿ",
+            "hi": "आधिकारिक आवेदन स्थिति"
+          },
+          "passage": "National Crop Insurance Portal offers Application Status."
+        }
+      ],
+      "steps": [
+        {
+          "text": {
+            "en": "Check the current state notification and deadline, then use Farmer Corner on the national crop insurance portal.",
+            "kn": "ರಾಜ್ಯದ ಹಂಗಾಮಿನ ಅಧಿಸೂಚನೆ ಮತ್ತು ಕೊನೆಯ ದಿನಾಂಕ ಪರಿಶೀಲಿಸಿ, ರಾಷ್ಟ್ರೀಯ ಬೆಳೆ ವಿಮಾ ತಾಣದ Farmer Corner ಬಳಸಿ.",
+            "hi": "राज्य की मौसमी अधिसूचना और अंतिम तिथि जाँचकर राष्ट्रीय फसल बीमा पोर्टल के Farmer Corner का उपयोग करें।"
+          },
+          "evidence": "guide"
+        }
+      ],
+      "documents": [
+        {
+          "kind": "conditional",
+          "text": {
+            "en": "Land/cultivation records or tenancy evidence as specified by the state notification.",
+            "kn": "ರಾಜ್ಯ ಅಧಿಸೂಚನೆ ತಿಳಿಸುವಂತೆ ಭೂಮಿ, ಸಾಗುವಳಿ ಅಥವಾ ಗೇಣಿ ಪುರಾವೆ.",
+            "hi": "राज्य अधिसूचना के अनुसार भूमि, खेती या किरायेदारी का प्रमाण।"
+          },
+          "evidence": "guide"
+        }
+      ],
+      "notes": [
+        {
+          "text": {
+            "en": "Farmer share of sum insured is capped at 2% for Kharif food/oilseed crops, 1.5% for Rabi and 5% for annual commercial/horticultural crops. Confirm your crop-specific amount.",
+            "kn": "ವಿಮಾ ಮೊತ್ತದಲ್ಲಿ ರೈತರ ಗರಿಷ್ಠ ಪಾಲು ಖಾರಿಫ್ ಆಹಾರ/ಎಣ್ಣೆಕಾಳಿಗೆ 2%, ರಬಿಗೆ 1.5%, ವಾರ್ಷಿಕ ವಾಣಿಜ್ಯ/ತೋಟಗಾರಿಕಾ ಬೆಳೆಗೆ 5%. ನಿಮ್ಮ ಬೆಳೆಯ ಮೊತ್ತ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.",
+            "hi": "बीमित राशि पर किसान का अधिकतम हिस्सा खरीफ खाद्य/तिलहन फसल में 2%, रबी में 1.5% और वार्षिक वाणिज्यिक/बागवानी फसल में 5% है। अपनी फसल का शुल्क जाँचें।"
+          },
+          "evidence": "rate"
+        }
+      ],
+      "premium": null,
+      "application": "https://pmfby.gov.in/",
+      "application_mode": "portal",
+      "cost_note": {
+        "text": {
+          "en": "Farmer share of sum insured is capped at 2% for Kharif food/oilseed crops, 1.5% for Rabi and 5% for annual commercial/horticultural crops. Confirm your crop-specific amount.",
+          "kn": "ವಿಮಾ ಮೊತ್ತದಲ್ಲಿ ರೈತರ ಗರಿಷ್ಠ ಪಾಲು ಖಾರಿಫ್ ಆಹಾರ/ಎಣ್ಣೆಕಾಳಿಗೆ 2%, ರಬಿಗೆ 1.5%, ವಾರ್ಷಿಕ ವಾಣಿಜ್ಯ/ತೋಟಗಾರಿಕಾ ಬೆಳೆಗೆ 5%. ನಿಮ್ಮ ಬೆಳೆಯ ಮೊತ್ತ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.",
+          "hi": "बीमित राशि पर किसान का अधिकतम हिस्सा खरीफ खाद्य/तिलहन फसल में 2%, रबी में 1.5% और वार्षिक वाणिज्यिक/बागवानी फसल में 5% है। अपनी फसल का शुल्क जाँचें।"
+        },
+        "evidence": "rate"
+      }
+    },
+    {
+      "id": "jssk",
+      "version": 1,
+      "status": "published",
+      "scheme_status": "active",
+      "reviewed": "2026-12-03",
+      "kind": "health",
+      "jurisdiction": "Central",
+      "tags": [
+        "women",
+        "child"
+      ],
+      "department": {
+        "en": "Ministry of Health and Family Welfare",
+        "kn": "ಆರೋಗ್ಯ ಮತ್ತು ಕುಟುಂಬ ಕಲ್ಯಾಣ ಸಚಿವಾಲಯ",
+        "hi": "स्वास्थ्य एवं परिवार कल्याण मंत्रालय"
+      },
+      "name": {
+        "en": "Janani Shishu Suraksha Karyakram (JSSK)",
+        "kn": "ಜನನಿ ಶಿಶು ಸುರಕ್ಷಾ ಕಾರ್ಯಕ್ರಮ (JSSK)",
+        "hi": "जननी शिशु सुरक्षा कार्यक्रम (JSSK)"
+      },
+      "overview": {
+        "text": {
+          "en": "Public health entitlement covering free delivery, including caesarean delivery, and treatment for sick infants at government facilities.",
+          "kn": "ಸರ್ಕಾರಿ ಆರೋಗ್ಯ ಕೇಂದ್ರಗಳಲ್ಲಿ ಸಿಸೇರಿಯನ್ ಸೇರಿದಂತೆ ಉಚಿತ ಹೆರಿಗೆ ಮತ್ತು ಅಸ್ವಸ್ಥ ಶಿಶುಗಳಿಗೆ ಚಿಕಿತ್ಸೆ ಒದಗಿಸುವ ಸಾರ್ವಜನಿಕ ಆರೋಗ್ಯ ಸೌಲಭ್ಯ.",
+          "hi": "सरकारी स्वास्थ्य संस्थानों में सिजेरियन सहित निःशुल्क प्रसव और बीमार शिशुओं का उपचार देने वाला सार्वजनिक स्वास्थ्य कार्यक्रम।"
+        },
+        "evidence": "guide"
+      },
+      "rule": {
+        "field": "maternalcare",
+        "op": "eq",
+        "value": "yes",
+        "text": {
+          "en": "Delivery care for pregnant women or treatment for sick infants at government facilities.",
+          "kn": "ಸರ್ಕಾರಿ ಕೇಂದ್ರಗಳಲ್ಲಿ ಗರ್ಭಿಣಿಯರ ಹೆರಿಗೆ ಅಥವಾ ಅಸ್ವಸ್ಥ ಶಿಶುಗಳ ಚಿಕಿತ್ಸೆ.",
+          "hi": "सरकारी संस्थान में गर्भवती महिला का प्रसव या बीमार शिशु का उपचार।"
+        },
+        "evidence": "guide"
+      },
+      "sources": [
+        {
+          "id": "guide",
+          "url": "https://nhm.gov.in/nhm/index4.php?lang=1&level=0&lid=171&linkid=150",
+          "title": {
+            "en": "Official programme guidance",
+            "kn": "ಅಧಿಕೃತ ಯೋಜನಾ ಮಾಹಿತಿ",
+            "hi": "आधिकारिक कार्यक्रम मार्गदर्शन"
+          },
+          "passage": "National Health Mission lists free delivery and infant treatment entitlements at public institutions."
+        }
+      ],
+      "steps": [
+        {
+          "text": {
+            "en": "Contact the government health facility providing the service. Ask about free diagnostics, medicines and referral transport.",
+            "kn": "ಸೇವೆ ನೀಡುವ ಸರ್ಕಾರಿ ಆರೋಗ್ಯ ಕೇಂದ್ರ ಸಂಪರ್ಕಿಸಿ. ಉಚಿತ ಪರೀಕ್ಷೆ, ಔಷಧಿ ಮತ್ತು ರೆಫರಲ್ ಸಾರಿಗೆ ಕುರಿತು ಕೇಳಿ.",
+            "hi": "सेवा देने वाले सरकारी स्वास्थ्य संस्थान से संपर्क करें। निःशुल्क जाँच, दवाओं और रेफरल परिवहन के बारे में पूछें।"
+          },
+          "evidence": "guide"
+        }
+      ],
+      "documents": [],
+      "notes": [],
+      "premium": null,
+      "application": "https://nhm.gov.in/nhm/index4.php?lang=1&level=0&lid=171&linkid=150",
+      "application_mode": "guidance"
+    },
+    {
+      "id": "abark",
+      "version": 1,
+      "status": "published",
+      "scheme_status": "active",
+      "reviewed": "2026-12-03",
+      "kind": "health",
+      "jurisdiction": "Karnataka",
+      "tags": [
+        "child",
+        "senior"
+      ],
+      "department": {
+        "en": "Suvarna Arogya Suraksha Trust, Karnataka",
+        "kn": "ಸುವರ್ಣ ಆರೋಗ್ಯ ಸುರಕ್ಷಾ ಟ್ರಸ್ಟ್, ಕರ್ನಾಟಕ",
+        "hi": "सुवर्ण आरोग्य सुरक्षा ट्रस्ट, कर्नाटक"
+      },
+      "name": {
+        "en": "Ayushman Bharat–Arogya Karnataka (AB-ArK)",
+        "kn": "ಆಯುಷ್ಮಾನ್ ಭಾರತ್–ಆರೋಗ್ಯ ಕರ್ನಾಟಕ (AB-ArK)",
+        "hi": "आयुष्मान भारत–आरोग्य कर्नाटक (AB-ArK)"
+      },
+      "overview": {
+        "text": {
+          "en": "Karnataka’s integrated health assurance programme. Treatment entitlement depends on household category, procedure and referral rules.",
+          "kn": "ಕರ್ನಾಟಕದ ಸಮಗ್ರ ಆರೋಗ್ಯ ರಕ್ಷಣಾ ಯೋಜನೆ. ಕುಟುಂಬದ ವರ್ಗ, ಚಿಕಿತ್ಸೆ ಮತ್ತು ರೆಫರಲ್ ನಿಯಮಗಳ ಪ್ರಕಾರ ಸೌಲಭ್ಯ ಬದಲಾಗುತ್ತದೆ.",
+          "hi": "कर्नाटक की एकीकृत स्वास्थ्य सुरक्षा योजना। लाभ परिवार की श्रेणी, उपचार और रेफरल नियमों पर निर्भर है।"
+        },
+        "evidence": "guide"
+      },
+      "rule": {
+        "field": "karnataka",
+        "op": "eq",
+        "value": "yes",
+        "text": {
+          "en": "Karnataka residence; the facility must check household category and treatment entitlement.",
+          "kn": "ಕರ್ನಾಟಕದ ನಿವಾಸ; ಕುಟುಂಬದ ವರ್ಗ ಮತ್ತು ಚಿಕಿತ್ಸೆಯ ಅರ್ಹತೆಯನ್ನು ಕೇಂದ್ರ ದೃಢಪಡಿಸಬೇಕು.",
+          "hi": "कर्नाटक निवासी; संस्थान को परिवार की श्रेणी और उपचार पात्रता जाँचनी होगी।"
+        },
+        "evidence": "guide"
+      },
+      "sources": [
+        {
+          "id": "guide",
+          "url": "https://kla.kar.nic.in/council/Replies/unstarred/09122024/usq14%2809122024%29.pdf",
+          "title": {
+            "en": "Official programme guidance",
+            "kn": "ಅಧಿಕೃತ ಯೋಜನಾ ಮಾಹಿತಿ",
+            "hi": "आधिकारिक कार्यक्रम मार्गदर्शन"
+          },
+          "passage": "Annexed implementation guidance, pp. 13–22: eligible and general patients, public institution enrolment, referrals."
+        },
+        {
+          "id": "overview",
+          "url": "https://www.india.gov.in/category/health-wellness/subcategory/health-resources/details/arogya-karnataka-scheme-karnataka",
+          "title": {
+            "en": "Official programme guidance",
+            "kn": "ಅಧಿಕೃತ ಯೋಜನಾ ಮಾಹಿತಿ",
+            "hi": "आधिकारिक कार्यक्रम मार्गदर्शन"
+          },
+          "passage": "National Portal identifies Karnataka assurance schemes and the implementing trust."
+        }
+      ],
+      "steps": [
+        {
+          "text": {
+            "en": "Visit a participating public health institution. Ask its registration desk to check your AB-ArK record, coverage and referral requirement.",
+            "kn": "ಭಾಗವಹಿಸುವ ಸರ್ಕಾರಿ ಆರೋಗ್ಯ ಕೇಂದ್ರದ ನೋಂದಣಿ ವಿಭಾಗದಲ್ಲಿ AB-ArK ದಾಖಲೆ, ಸೌಲಭ್ಯ ಮತ್ತು ರೆಫರಲ್ ಬಗ್ಗೆ ವಿಚಾರಿಸಿ.",
+            "hi": "सहभागी सरकारी स्वास्थ्य संस्थान के पंजीकरण डेस्क से AB-ArK रिकॉर्ड, कवरेज और रेफरल की जाँच कराएँ।"
+          },
+          "evidence": "guide"
+        }
+      ],
+      "documents": [],
+      "notes": [],
+      "premium": null,
+      "application": "https://kla.kar.nic.in/council/Replies/unstarred/09122024/usq14%2809122024%29.pdf",
+      "application_mode": "guidance"
+    },
+    {
+      "id": "kasp",
+      "version": 1,
+      "status": "published",
+      "scheme_status": "active",
+      "reviewed": "2026-12-03",
+      "kind": "health",
+      "jurisdiction": "Kerala",
+      "tags": [
+        "child",
+        "senior"
+      ],
+      "department": {
+        "en": "Kerala State Health Agency",
+        "kn": "ಕೇರಳ ರಾಜ್ಯ ಆರೋಗ್ಯ ಸಂಸ್ಥೆ",
+        "hi": "केरल राज्य स्वास्थ्य एजेंसी"
+      },
+      "name": {
+        "en": "Karunya Arogya Suraksha Padhathi (KASP)",
+        "kn": "ಕಾರುಣ್ಯ ಆರೋಗ್ಯ ಸುರಕ್ಷಾ ಪದ್ಧತಿ (KASP)",
+        "hi": "कारुण्य आरोग्य सुरक्षा पद्धति (KASP)"
+      },
+      "overview": {
+        "text": {
+          "en": "Up to ₹5 lakh per eligible Kerala family per year for covered secondary and tertiary hospital care.",
+          "kn": "ಅರ್ಹ ಕೇರಳ ಕುಟುಂಬಕ್ಕೆ ವರ್ಷಕ್ಕೆ ₹5 ಲಕ್ಷದವರೆಗೆ ನಿಗದಿತ ದ್ವಿತೀಯ ಮತ್ತು ತೃತೀಯ ಹಂತದ ಆಸ್ಪತ್ರೆ ಚಿಕಿತ್ಸೆಗೆ ಸೌಲಭ್ಯ.",
+          "hi": "केरल के पात्र परिवार को शामिल द्वितीयक और तृतीयक अस्पताल उपचार के लिए सालाना ₹5 लाख तक।"
+        },
+        "evidence": "guide"
+      },
+      "rule": {
+        "field": "keralalist",
+        "op": "eq",
+        "value": "yes",
+        "text": {
+          "en": "Family is included in the Kerala KASP beneficiary database.",
+          "kn": "ಕುಟುಂಬ ಕೇರಳ KASP ಫಲಾನುಭವಿ ಪಟ್ಟಿಯಲ್ಲಿದೆ.",
+          "hi": "परिवार केरल KASP लाभार्थी सूची में शामिल है।"
+        },
+        "evidence": "guide"
+      },
+      "sources": [
+        {
+          "id": "guide",
+          "url": "https://sha.kerala.gov.in/?lang=en",
+          "title": {
+            "en": "Official programme guidance",
+            "kn": "ಅಧಿಕೃತ ಯೋಜನಾ ಮಾಹಿತಿ",
+            "hi": "आधिकारिक कार्यक्रम मार्गदर्शन"
+          },
+          "passage": "Kerala State Health Agency describes family hospitalisation cover for eligible vulnerable Kerala families."
+        },
+        {
+          "id": "kiosk",
+          "url": "https://health.kerala.gov.in/financialaiditemPDF/eyJpdiI6IlNYWjZZcENzYkNEWnFNeEh2SWphZFE9PSIsInZhbHVlIjoiMmFPdVZ0Y0Y1V0Z0dkxFR2FqQ2NSQT09IiwibWFjIjoiMTA5Y2MyODM5M2M1Njk2NDFmMWY5ZjY4NjA2MzQ3NDM4ZmNhY2E1MzkwNjVlN2I2MTk2Njg4ZjhlYmU0ZDI0YyIsInRhZyI6IiJ9",
+          "title": {
+            "en": "Official programme guidance",
+            "kn": "ಅಧಿಕೃತ ಯೋಜನಾ ಮಾಹಿತಿ",
+            "hi": "आधिकारिक कार्यक्रम मार्गदर्शन"
+          },
+          "passage": "State Department of Health directs applicants to KASP kiosks in empanelled hospitals."
+        }
+      ],
+      "steps": [
+        {
+          "text": {
+            "en": "Ask the KASP kiosk at an empanelled hospital to check your family entitlement and the planned procedure.",
+            "kn": "ಪಟ್ಟಿಯ ಆಸ್ಪತ್ರೆಯ KASP ಕೇಂದ್ರದಲ್ಲಿ ಕುಟುಂಬದ ಅರ್ಹತೆ ಮತ್ತು ಉದ್ದೇಶಿತ ಚಿಕಿತ್ಸೆ ಪರಿಶೀಲಿಸಿ.",
+            "hi": "सूचीबद्ध अस्पताल के KASP कियोस्क पर परिवार की पात्रता और प्रस्तावित प्रक्रिया जाँचें।"
+          },
+          "evidence": "kiosk"
+        }
+      ],
+      "documents": [],
+      "notes": [],
+      "premium": null,
+      "application": "https://sha.kerala.gov.in/?lang=en",
+      "application_mode": "guidance"
+    },
+    {
+      "id": "cghs",
+      "version": 1,
+      "status": "published",
+      "scheme_status": "active",
+      "reviewed": "2026-12-03",
+      "kind": "health",
+      "jurisdiction": "Central",
+      "tags": [
+        "employee"
+      ],
+      "department": {
+        "en": "Ministry of Health and Family Welfare",
+        "kn": "ಆರೋಗ್ಯ ಮತ್ತು ಕುಟುಂಬ ಕಲ್ಯಾಣ ಸಚಿವಾಲಯ",
+        "hi": "स्वास्थ्य एवं परिवार कल्याण मंत्रालय"
+      },
+      "name": {
+        "en": "Central Government Health Scheme (CGHS)",
+        "kn": "ಕೇಂದ್ರ ಸರ್ಕಾರದ ಆರೋಗ್ಯ ಯೋಜನೆ (CGHS)",
+        "hi": "केंद्र सरकार स्वास्थ्य योजना (CGHS)"
+      },
+      "overview": {
+        "text": {
+          "en": "Eligible central government employees and other approved beneficiary groups can use CGHS health services. This guide describes the serving employee card route.",
+          "kn": "ಅರ್ಹ ಕೇಂದ್ರ ಸರ್ಕಾರಿ ನೌಕರರು ಮತ್ತು ಇತರ ಅನುಮೋದಿತ ಫಲಾನುಭವಿಗಳು CGHS ಆರೋಗ್ಯ ಸೇವೆ ಪಡೆಯಬಹುದು. ಇಲ್ಲಿ ಸೇವೆಯಲ್ಲಿರುವ ನೌಕರರ ಕಾರ್ಡ್ ಮಾರ್ಗ ವಿವರಿಸಲಾಗಿದೆ.",
+          "hi": "पात्र केंद्रीय कर्मचारी और अन्य स्वीकृत समूह CGHS स्वास्थ्य सेवाएँ ले सकते हैं। यहाँ सेवारत कर्मचारी का कार्ड मार्ग बताया गया है।"
+        },
+        "evidence": "guide"
+      },
+      "rule": {
+        "field": "cghs",
+        "op": "eq",
+        "value": "yes",
+        "text": {
+          "en": "Department confirms a CGHS beneficiary category.",
+          "kn": "ಇಲಾಖೆಯು CGHS ಫಲಾನುಭವಿ ವರ್ಗವನ್ನು ದೃಢಪಡಿಸುತ್ತದೆ.",
+          "hi": "विभाग CGHS लाभार्थी श्रेणी की पुष्टि करता है।"
+        },
+        "evidence": "guide"
+      },
+      "sources": [
+        {
+          "id": "guide",
+          "url": "https://www.bis.gov.in/wp-content/uploads/2024/07/Guidelines-for-issue-of-CGHS-Card.pdf",
+          "title": {
+            "en": "Official programme guidance",
+            "kn": "ಅಧಿಕೃತ ಯೋಜನಾ ಮಾಹಿತಿ",
+            "hi": "आधिकारिक कार्यक्रम मार्गदर्शन"
+          },
+          "passage": "MoHFW card guidelines, paragraphs covering serving employees and sponsoring departments."
+        },
+        {
+          "id": "form",
+          "url": "https://vmmc-sjh.mohfw.gov.in/application-new-cghs-card-serving-employee",
+          "title": {
+            "en": "Official programme guidance",
+            "kn": "ಅಧಿಕೃತ ಯೋಜನಾ ಮಾಹಿತಿ",
+            "hi": "आधिकारिक कार्यक्रम मार्गदर्शन"
+          },
+          "passage": "Official serving employee application and supporting particulars."
+        }
+      ],
+      "steps": [
+        {
+          "text": {
+            "en": "Ask your department to verify entitlement and the current card process. Use the serving employee application form and submit the required particulars through your sponsoring authority.",
+            "kn": "ಅರ್ಹತೆ ಮತ್ತು ಪ್ರಸ್ತುತ ಕಾರ್ಡ್ ಕ್ರಮವನ್ನು ಇಲಾಖೆಯಲ್ಲಿ ಪರಿಶೀಲಿಸಿ. ಸೇವೆಯಲ್ಲಿರುವ ನೌಕರರ ನಮೂನೆ ಮತ್ತು ವಿವರಗಳನ್ನು ಪ್ರಾಯೋಜಕ ಪ್ರಾಧಿಕಾರಕ್ಕೆ ಸಲ್ಲಿಸಿ.",
+            "hi": "विभाग से पात्रता और मौजूदा कार्ड प्रक्रिया जाँचें। सेवारत कर्मचारी का आवेदन और आवश्यक विवरण प्रायोजक प्राधिकारी के माध्यम से दें।"
+          },
+          "evidence": "guide"
+        }
+      ],
+      "documents": [
+        {
+          "kind": "mandatory",
+          "text": {
+            "en": "For the serving employee card, signed application and photographs as specified by the department.",
+            "kn": "ಸೇವೆಯಲ್ಲಿರುವ ನೌಕರರ ಕಾರ್ಡ್‌ಗೆ ಇಲಾಖೆ ಸೂಚಿಸಿದ ಸಹಿ ಮಾಡಿದ ಅರ್ಜಿ ಮತ್ತು ಭಾವಚಿತ್ರಗಳು.",
+            "hi": "सेवारत कर्मचारी कार्ड के लिए विभाग के अनुसार हस्ताक्षरित आवेदन और फोटो।"
+          },
+          "evidence": "guide"
+        }
+      ],
+      "notes": [],
+      "premium": null,
+      "application": "https://vmmc-sjh.mohfw.gov.in/application-new-cghs-card-serving-employee",
+      "application_mode": "form"
+    },
+    {
+      "id": "esi",
+      "version": 1,
+      "status": "published",
+      "scheme_status": "active",
+      "reviewed": "2026-12-03",
+      "kind": "health",
+      "jurisdiction": "Central",
+      "tags": [
+        "worker",
+        "employee"
+      ],
+      "department": {
+        "en": "Employees’ State Insurance Corporation",
+        "kn": "ನೌಕರರ ರಾಜ್ಯ ವಿಮಾ ನಿಗಮ",
+        "hi": "कर्मचारी राज्य बीमा निगम"
+      },
+      "name": {
+        "en": "Employees’ State Insurance (ESI)",
+        "kn": "ನೌಕರರ ರಾಜ್ಯ ವಿಮೆ (ESI)",
+        "hi": "कर्मचारी राज्य बीमा (ESI)"
+      },
+      "overview": {
+        "text": {
+          "en": "Employment-linked social insurance. Insured workers and eligible family members receive medical care through ESI facilities; other benefits have separate conditions.",
+          "kn": "ಉದ್ಯೋಗ ಆಧಾರಿತ ಸಾಮಾಜಿಕ ವಿಮೆ. ವಿಮಿತ ಕಾರ್ಮಿಕರು ಮತ್ತು ಅರ್ಹ ಕುಟುಂಬ ಸದಸ್ಯರಿಗೆ ESI ಕೇಂದ್ರಗಳಲ್ಲಿ ಚಿಕಿತ್ಸೆ ದೊರೆಯುತ್ತದೆ; ಇತರ ಸೌಲಭ್ಯಗಳಿಗೆ ಪ್ರತ್ಯೇಕ ಷರತ್ತುಗಳಿವೆ.",
+          "hi": "रोजगार से जुड़ा सामाजिक बीमा। बीमित कर्मचारियों और पात्र परिवार को ESI संस्थानों में इलाज मिलता है। अन्य लाभों की अलग शर्तें हैं।"
+        },
+        "evidence": "guide"
+      },
+      "rule": {
+        "field": "esi",
+        "op": "eq",
+        "value": "yes",
+        "text": {
+          "en": "Worker is in insurable employment; check coverage and family registration with the employer.",
+          "kn": "ಕಾರ್ಮಿಕರು ವಿಮೆಗೆ ಒಳಪಟ್ಟ ಉದ್ಯೋಗದಲ್ಲಿದ್ದಾರೆ; ಉದ್ಯೋಗದಾತರಲ್ಲಿ ಅರ್ಹತೆ ಮತ್ತು ಕುಟುಂಬದ ನೋಂದಣಿ ಪರಿಶೀಲಿಸಿ.",
+          "hi": "कर्मचारी बीमा-योग्य रोजगार में है। नियोक्ता से कवरेज और परिवार का पंजीकरण जाँचें।"
+        },
+        "evidence": "guide"
+      },
+      "sources": [
+        {
+          "id": "guide",
+          "url": "https://esic.gov.in/attachments/citizens_charter/485c7209dc413fcd841d4f59191e05a4.pdf",
+          "title": {
+            "en": "Official programme guidance",
+            "kn": "ಅಧಿಕೃತ ಯೋಜನಾ ಮಾಹಿತಿ",
+            "hi": "आधिकारिक कार्यक्रम मार्गदर्शन"
+          },
+          "passage": "Employer instructions on e-Pehchan, covered workers and family records."
+        },
+        {
+          "id": "rate",
+          "url": "https://esic.gov.in/attachments/publicationfile/Annual_Report_2024_2025_1768556111.pdf",
+          "title": {
+            "en": "Official programme guidance",
+            "kn": "ಅಧಿಕೃತ ಯೋಜನಾ ಮಾಹಿತಿ",
+            "hi": "आधिकारिक कार्यक्रम मार्गदर्शन"
+          },
+          "passage": "Annual report section on contributions: normal contribution shares are 0.75% and 3.25% of wages."
+        }
+      ],
+      "steps": [
+        {
+          "text": {
+            "en": "Ask your employer to register you through ESIC and provide the e-Pehchan identification document. Verify family particulars and the assigned facility.",
+            "kn": "ESIC ಮೂಲಕ ನೋಂದಣಿ ಮತ್ತು ಇ-ಪೆಹಚಾನ್ ದಾಖಲೆಗಾಗಿ ಉದ್ಯೋಗದಾತರನ್ನು ಕೇಳಿ. ಕುಟುಂಬದ ವಿವರ ಮತ್ತು ನಿಯೋಜಿತ ಕೇಂದ್ರ ಪರಿಶೀಲಿಸಿ.",
+            "hi": "नियोक्ता से ESIC पंजीकरण और ई-पहचान दस्तावेज़ लें। परिवार का विवरण और आवंटित सुविधा जाँचें।"
+          },
+          "evidence": "guide"
+        }
+      ],
+      "documents": [],
+      "notes": [
+        {
+          "text": {
+            "en": "Standard contribution rates are 0.75% of wages for the employee and 3.25% for the employer. Ask payroll about applicable exemptions and wage limits.",
+            "kn": "ಸಾಮಾನ್ಯವಾಗಿ ವೇತನದ 0.75% ನೌಕರರ ಮತ್ತು 3.25% ಉದ್ಯೋಗದಾತರ ಪಾಲು. ಅನ್ವಯಿಸುವ ವಿನಾಯಿತಿ ಮತ್ತು ವೇತನ ಮಿತಿಯನ್ನು ವೇತನ ವಿಭಾಗದಲ್ಲಿ ಪರಿಶೀಲಿಸಿ.",
+            "hi": "सामान्य योगदान वेतन का 0.75% कर्मचारी और 3.25% नियोक्ता का है। लागू छूट और वेतन सीमा वेतन विभाग से जाँचें।"
+          },
+          "evidence": "rate"
+        }
+      ],
+      "premium": null,
+      "application": "https://esic.gov.in/attachments/citizens_charter/485c7209dc413fcd841d4f59191e05a4.pdf",
+      "application_mode": "guidance",
+      "cost_note": {
+        "text": {
+          "en": "Standard contribution rates are 0.75% of wages for the employee and 3.25% for the employer. Ask payroll about applicable exemptions and wage limits.",
+          "kn": "ಸಾಮಾನ್ಯವಾಗಿ ವೇತನದ 0.75% ನೌಕರರ ಮತ್ತು 3.25% ಉದ್ಯೋಗದಾತರ ಪಾಲು. ಅನ್ವಯಿಸುವ ವಿನಾಯಿತಿ ಮತ್ತು ವೇತನ ಮಿತಿಯನ್ನು ವೇತನ ವಿಭಾಗದಲ್ಲಿ ಪರಿಶೀಲಿಸಿ.",
+          "hi": "सामान्य योगदान वेतन का 0.75% कर्मचारी और 3.25% नियोक्ता का है। लागू छूट और वेतन सीमा वेतन विभाग से जाँचें।"
+        },
+        "evidence": "rate"
+      }
+    },
+    {
+      "id": "rsby",
+      "version": 1,
+      "status": "published",
+      "scheme_status": "discontinued",
+      "reviewed": "2026-12-03",
+      "kind": "health",
+      "jurisdiction": "Central",
+      "tags": [
+        "worker"
+      ],
+      "department": {
+        "en": "Ministry of Health and Family Welfare",
+        "kn": "ಆರೋಗ್ಯ ಮತ್ತು ಕುಟುಂಬ ಕಲ್ಯಾಣ ಸಚಿವಾಲಯ",
+        "hi": "स्वास्थ्य एवं परिवार कल्याण मंत्रालय"
+      },
+      "name": {
+        "en": "Rashtriya Swasthya Bima Yojana (RSBY)",
+        "kn": "ರಾಷ್ಟ್ರೀಯ ಸ್ವಾಸ್ಥ್ಯ ಬಿಮಾ ಯೋಜನೆ (RSBY)",
+        "hi": "राष्ट्रीय स्वास्थ्य बीमा योजना (RSBY)"
+      },
+      "overview": {
+        "text": {
+          "en": "Historical record. RSBY was subsumed into AB PM-JAY in September 2018.",
+          "kn": "ಐತಿಹಾಸಿಕ ದಾಖಲೆ. ಸೆಪ್ಟೆಂಬರ್ 2018ರಲ್ಲಿ RSBY ಅನ್ನು AB PM-JAY ಯಲ್ಲಿ ವಿಲೀನಗೊಳಿಸಲಾಯಿತು.",
+          "hi": "ऐतिहासिक रिकॉर्ड। सितंबर 2018 में RSBY को AB PM-JAY में समाहित किया गया।"
+        },
+        "evidence": "guide"
+      },
+      "rule": {
+        "field": "listed",
+        "op": "eq",
+        "value": "yes",
+        "text": {
+          "en": "Historical programme; fresh RSBY enrolment is unavailable.",
+          "kn": "ಹಿಂದಿನ ಯೋಜನೆ; ಹೊಸ RSBY ನೋಂದಣಿ ಲಭ್ಯವಿಲ್ಲ.",
+          "hi": "पूर्व योजना; नया RSBY नामांकन उपलब्ध नहीं है।"
+        },
+        "evidence": "guide"
+      },
+      "sources": [
+        {
+          "id": "guide",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1942082",
+          "title": {
+            "en": "Official programme guidance",
+            "kn": "ಅಧಿಕೃತ ಯೋಜನಾ ಮಾಹಿತಿ",
+            "hi": "आधिकारिक कार्यक्रम मार्गदर्शन"
+          },
+          "passage": "Ministry of Labour, July 2023, confirms absorption of RSBY by PM-JAY on 23 September 2018."
+        }
+      ],
+      "steps": [
+        {
+          "text": {
+            "en": "Use the PM-JAY entry to check the current beneficiary route.",
+            "kn": "ಪ್ರಸ್ತುತ ಫಲಾನುಭವಿ ಮಾರ್ಗಕ್ಕೆ PM-JAY ವಿವರ ನೋಡಿ.",
+            "hi": "वर्तमान लाभार्थी मार्ग के लिए PM-JAY विवरण देखें।"
+          },
+          "evidence": "guide"
+        }
+      ],
+      "documents": [],
+      "notes": [],
+      "premium": null,
+      "application": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1942082",
+      "application_mode": "unavailable"
+    },
+    {
+      "id": "arogya-bhagya-police",
+      "version": 1,
+      "status": "published",
+      "scheme_status": "unverified",
+      "reviewed": "2026-12-03",
+      "kind": "health",
+      "jurisdiction": "Karnataka",
+      "tags": [
+        "employee"
+      ],
+      "department": {
+        "en": "Karnataka Police",
+        "kn": "ಕರ್ನಾಟಕ ಪೊಲೀಸ್ ಇಲಾಖೆ",
+        "hi": "कर्नाटक पुलिस"
+      },
+      "name": {
+        "en": "Arogya Bhagya for Karnataka Police",
+        "kn": "ಕರ್ನಾಟಕ ಪೊಲೀಸ್ ಆರೋಗ್ಯ ಭಾಗ್ಯ",
+        "hi": "कर्नाटक पुलिस आरोग्य भाग्य"
+      },
+      "overview": {
+        "text": {
+          "en": "Historical public accounts document medical expenditure under this police programme. Current enrolment, benefits and rules could not be independently established.",
+          "kn": "ಪೊಲೀಸರ ಈ ಯೋಜನೆಯಡಿ ಚಿಕಿತ್ಸೆಯ ವೆಚ್ಚವನ್ನು ಹಳೆಯ ಸರ್ಕಾರಿ ಲೆಕ್ಕಗಳು ದಾಖಲಿಸಿವೆ. ಪ್ರಸ್ತುತ ನೋಂದಣಿ, ಸೌಲಭ್ಯ ಮತ್ತು ನಿಯಮಗಳನ್ನು ದೃಢಪಡಿಸಲಾಗಿಲ್ಲ.",
+          "hi": "सरकारी लेखों में इस पुलिस कार्यक्रम के चिकित्सा व्यय का उल्लेख है। वर्तमान नामांकन, लाभ और नियमों की स्वतंत्र पुष्टि नहीं हुई।"
+        },
+        "evidence": "guide"
+      },
+      "rule": {
+        "field": "karnataka",
+        "op": "eq",
+        "value": "yes",
+        "text": {
+          "en": "Current eligibility unverified.",
+          "kn": "ಪ್ರಸ್ತುತ ಅರ್ಹತೆ ದೃಢಪಟ್ಟಿಲ್ಲ.",
+          "hi": "वर्तमान पात्रता अपुष्ट है।"
+        },
+        "evidence": "guide"
+      },
+      "sources": [
+        {
+          "id": "guide",
+          "url": "https://cag.gov.in/uploads/state_accounts_report/account-report-3-Appropriation-Account-2020-2021-061b878738742b0-16558377.pdf",
+          "title": {
+            "en": "Official programme guidance",
+            "kn": "ಅಧಿಕೃತ ಯೋಜನಾ ಮಾಹಿತಿ",
+            "hi": "आधिकारिक कार्यक्रम मार्गदर्शन"
+          },
+          "passage": "Karnataka appropriation accounts for 2020–21, police welfare medical bills; evidence of historical operation only."
+        }
+      ],
+      "steps": [
+        {
+          "text": {
+            "en": "Ask the Karnataka Police welfare office whether this programme accepts enrolment. A current public application link was not verified.",
+            "kn": "ಈ ಯೋಜನೆಗೆ ನೋಂದಣಿ ಲಭ್ಯವಿದೆಯೇ ಎಂದು ಪೊಲೀಸ್ ಕಲ್ಯಾಣ ವಿಭಾಗದಲ್ಲಿ ವಿಚಾರಿಸಿ. ಪ್ರಸ್ತುತ ಸಾರ್ವಜನಿಕ ಅರ್ಜಿ ಕೊಂಡಿ ದೃಢಪಟ್ಟಿಲ್ಲ.",
+            "hi": "पुलिस कल्याण कार्यालय से मौजूदा नामांकन की जानकारी लें। सार्वजनिक आवेदन लिंक की पुष्टि नहीं हुई।"
+          },
+          "evidence": "guide"
+        }
+      ],
+      "documents": [],
+      "notes": [],
+      "premium": null,
+      "application": "https://cag.gov.in/uploads/state_accounts_report/account-report-3-Appropriation-Account-2020-2021-061b878738742b0-16558377.pdf",
+      "application_mode": "unavailable"
+    }
+  ]
+}

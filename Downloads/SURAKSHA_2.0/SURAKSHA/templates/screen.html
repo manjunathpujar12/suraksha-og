@@ -1,0 +1,57 @@
+{% extends 'base.html' %}
+{% macro speak() %}<button type="button" class="quiet js-only" data-speak>◖ {{t('listen')}}</button>{% endmacro %}
+{% macro mic(id) %}<button class="quiet js-only" type="button" data-mic="{{id}}">◎ {{t('mic')}}</button>{% endmacro %}
+{% macro rules(r) %}{% if r.group %}<strong>{{t(r.group)}}</strong><ul>{% for sub in r['items'] %}<li>{{rules(sub)}}</li>{% endfor %}</ul>{% else %}{{L(r.text)}}{% endif %}{% endmacro %}
+{% macro cost(v) %}{% if v.id=="pmjay" and v.premium and v.premium.paise==0 %}{{t("freecover")}}{% elif v.premium %}₹{{'%.2f'|format(v.premium.paise/100)}} · {{t(v.premium.frequency)}}{% if s.budget is not none %}<br>{{t('within' if v.premium.paise <= s.budget*100*(12 if v.premium.frequency=='annual' else 1) else 'over')}}{% endif %}{% elif v.get('cost_note') %}{{L(v.cost_note.text)}}{% else %}{{t('officialcheck')}}{% endif %}{% endmacro %}
+{% macro sections(v) %}
+<h3>{{t('overview')}}</h3><p>{{L(v.overview.text)}}</p>
+<h3>{{t('rules')}}</h3>{{rules(v.rule)}}
+<h3>{{t('cost')}}</h3><p>{{cost(v)}}</p>
+{% if v.notes %}<h3>{{t('limits')}}</h3><ul>{% for n in v.notes %}<li>{{L(n.text)}}</li>{% endfor %}</ul>{% endif %}
+<h3>{{t('docs')}}</h3><ul>{% for d in v.documents %}<li><strong>{{t(d.kind)}}</strong> · {{L(d.text)}}</li>{% else %}<li>{{t('officialcheck')}}</li>{% endfor %}</ul>
+<h3>{{t('steps')}}</h3><ol>{% for step in v.steps %}<li>{{L(step.text)}}</li>{% endfor %}</ol>{% if v.application and v.get('scheme_status','active')=='active' %}<a href="{{v.application}}">{{t('guidance' if v.get('application_mode')=='guidance' else 'open')}}</a>{% endif %}
+<p>{{t('personalcheck')}} · {{t('officialcheck')}}</p><h3>{{t('source')}}</h3>{% for src in v.sources %}{% if src.url %}<a href="{{src.url}}">{{L(src.title)}}</a>{% else %}{{L(src.title)}}{% endif %}<br>{% endfor %}<small>{{t('review')}} · <time>{{v.reviewed}}</time></small>
+{% endmacro %}
+{% block content %}
+{% if page=='language' %}
+<section class="language-shell"><div class="art" aria-hidden="true"><div class="sun"></div><div class="hill h1"></div><div class="hill h2"></div><div class="hill h3"></div><span class="seal">✓</span></div><div class="language-body"><h1>{{t("welcome")}}</h1><p data-readable data-autospeak>{{t("greeting")}}</p>{{speak()}}<p><span lang="kn">ನಿಮ್ಮ ಭಾಷೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ</span> · <span lang="hi">अपनी भाषा चुनें</span></p><form method="post" class="languages">{{csrf()}}{% for code,label,glyph in [('kn','ಕನ್ನಡ','ಕ'),('hi','हिन्दी','अ'),('en','English','A')] %}<button name="lang" value="{{code}}" lang="{{code}}"><span aria-hidden="true">{{glyph}}</span>{{label}}</button>{% endfor %}</form></div></section>
+{% elif page=='onboard' %}
+<section class="panel">
+<small>{{t('step')}} {{index+1}} / 3</small>
+<h1>{{t('ask_'+field)}}</h1>
+<span hidden data-readable data-autospeak>{{t('ask_'+field)}}</span>{{speak()}}
+<form method="post" class="stack">{{csrf()}}<input type="hidden" name="step" value="{{field}}">
+<label for="{{field}}">{{t(field)}}</label><div class="inline"><input id="{{field}}" name="answer" maxlength="{{60 if field=='name' else 20}}" inputmode="{{'text' if field=='name' else 'numeric' if field=='age' else 'decimal'}}" value="{{value if value is not none else ''}}" {% if field!='budget' %}required{% endif %}>{{mic(field)}}</div>
+{% if field in ('budget','age') %}<small>{{t('digits')}}</small>{% endif %}{% if field=='budget' %}<small>{{t('hint')}}</small><label class="check"><input type="checkbox" name="unsure" {% if value is none %}checked{% endif %}>{{t('unknown')}}</label>{% endif %}
+<small class="js-only">{{t('voiceprivacy')}}</small>
+<button class="primary" name="action" value="continue">{{t('continue')}}</button>
+{% if index %}<button name="action" value="back" formnovalidate>{{t('back')}}</button>{% endif %}</form>
+</section>
+{% elif page=='home' %}
+{% include 'portal.html' %}
+{% elif page in ('directory','helpdesk') %}{% include 'directory.html' %}
+{% elif page=='question' %}
+<section class="panel"><small>{{t('find')}}</small><h1 data-readable>{{L(spec.label)}}</h1>{{speak()}}
+<form method="post" class="choices matchform" action="{{url_for('finder',q=q)}}">{{csrf()}}<fieldset><legend>{{t('tap')}}</legend>{% for k,v in spec.options.items() %}<button class="choice {{'selected' if current==k}}" name="answer" value="{{k}}">{{L(v)}}{% if current==k %} ✓{% endif %}</button>{% endfor %}</fieldset></form>
+<form class="stack matchform" method="post" action="{{url_for('finder',q=q)}}">{{csrf()}}<label for="typed">{{t('answer')}}</label><input id="typed" name="answer" maxlength="100" required><div class="actions">{{mic('typed')}}<button class="primary">{{t('respond')}}</button></div><small class="js-only">{{t('voiceprivacy')}}</small></form>
+<div class="actions"><a href="{{url_for('finder',q=previous) if previous else url_for('home')}}">{{t('back')}}</a><a href="/answers">{{t('edit')}}</a></div></section>
+{% elif page=='answers' %}
+<section class="panel"><h1>{{t('edit')}}</h1><a href="/onboarding">{{t('profile')}}</a>{% for k,q,v in items %}<p><a href="{{url_for('finder',q=k)}}">{{L(q.label)}} · {{L(q.options[v])}}</a></p>{% endfor %}<a class="primary" href="/finder">{{t('continue')}}</a></section>
+{% elif page=='results' %}
+<h1>{{t('results')}}</h1><p>{{t('disclaimer')}}</p><a href="/answers">{{t('edit')}}</a>
+{% for v,r in items %}<article><small>{{t(v.kind)}}</small><h2><a href="/scheme/{{v.id}}">{{L(v.name)}}</a></h2><b class="tag">{{t('potential')}}{% if r.state=='unknown' %} · {{t('more')}}{% endif %}</b><h3>{{t('why')}}</h3><p>{{t('whytext')}}</p>
+{% for key,ls in [('supported',r.supported),('pending',r.pending)] %}<h3>{{t(key)}}</h3><ul>{% for x in ls %}<li>{{L(x)}}</li>{% else %}<li>{{t('none')}}</li>{% endfor %}</ul>{% endfor %}
+<p>{{t('cost')}} · {{cost(v)}}</p><details><summary>{{t('details')}}</summary>{{sections(v)}}</details><a class="quiet" href="/scheme/{{v.id}}">{{t('details')}} / {{t('save')}}</a></article>
+{% else %}<article>{{t('empty')}} <a href="https://www.myscheme.gov.in/">{{t('help')}}</a></article>{% endfor %}
+{% elif page=='detail' %}
+<article><small>{{t(item.kind)}}</small><h1>{{L(item.name)}}</h1><p>{{t(item.get('scheme_status','active'))}} · {{item.get('department',{}).get(lang,'')}} · {{t('review')}} {{item.reviewed}}</p><p>{{t('practice') if demo else t('disclaimer')}}</p>{{sections(item)}}<form method="post" action="/scheme/{{item.id}}/save">{{csrf()}}<button class="primary" name="action" value="{{'remove' if item.id in s.get('saved',[]) else 'save'}}">{{t('remove' if item.id in s.get('saved',[]) else 'save')}}</button></form></article>
+{% elif page=='saved' %}
+<h1>{{t('saved')}}</h1>{% for v in items %}<a class="tile" href="/scheme/{{v.id}}"><small>{{t(v.kind)}}</small><h2>{{L(v.name)}}</h2></a>{% else %}<article>{{t('nosave')}}</article>{% endfor %}<a class="quiet" href="/finder">{{t('find')}}</a>
+{% elif page=='compare' %}
+<h1>{{t('compare')}}</h1><form class="panel"><fieldset><legend>{{t('pick')}}</legend>{% for v in records %}<label class="check"><input type="checkbox" name="id" value="{{v.id}}" {% if v.id in keys %}checked{% endif %}>{{L(v.name)}}</label>{% endfor %}</fieldset><button class="primary">{{t('compare')}}</button></form>
+{% if items %}<div class="scroll" tabindex="0" role="region" aria-label="{{t('compare')}}"><table><thead><tr><th>{{t('details')}}</th>{% for v in items %}<th scope="col"><a href="/scheme/{{v.id}}">{{L(v.name)}}</a></th>{% endfor %}</tr></thead><tbody>{% for k in ['overview','rules','cost','review'] %}<tr><th scope="row">{{t(k)}}</th>{% for v in items %}<td>{% if k=='overview' %}{{L(v.overview.text)}}{% elif k=='rules' %}{{rules(v.rule)}}{% elif k=='cost' %}{{cost(v)}}{% else %}{{v.reviewed}}{% endif %}</td>{% endfor %}</tr>{% endfor %}</tbody></table></div>{% endif %}
+{% elif page=='assistant' %}
+<section class="panel"><h1>{{t('assistant')}}</h1>{% for k in ('faq1','faq2','faq3') %}<a class="choice" href="{{url_for('assistant',topic=k)}}">{{t(k)}}</a>{% endfor %}<form method="post" action="/assistant" class="stack matchform">{{csrf()}}<label for="typed">{{t('askfree')}}</label><input id="typed" name="answer" maxlength="400" required><div class="actions">{{mic('typed')}}<button class="primary">{{t('respond')}}</button></div><small class="js-only">{{t('voiceprivacy')}}</small></form>{% if response and not topic %}<article><div data-readable data-autospeak>{% if s.joint_query %}<p>{{t("jointcheck")}}</p>{% endif %}
+{% for row in response %}{% set v=lookup.get(row.id) %}{% if v %}<h2>{{L(v.name)}}</h2><p>{{t(v.get('scheme_status','active'))}}</p>{% if row.section=='tracking' %}{% for src in v.sources if src.id=='tracking' %}<a href="{{src.url}}">{{t('tracking')}}</a>{% endfor %}{% elif row.section=='cost' %}{{cost(v)}} {% elif row.section=='rules' %}{{rules(v.rule)}}{% elif row.section in ('steps','documents','notes') %}{% for item in v.get(row.section,[]) %}<p>{{L(item.text)}}</p>{% else %}{{t('officialcheck')}}{% endfor %}{% else %}{{L(v.overview.text)}}{% endif %}<p>{% for src in v.sources %}<a href="{{src.url}}">{{L(src.title)}}</a> · {% endfor %}<a href="/scheme/{{v.id}}">{{t('details')}}</a>{% if row.section=='steps' and v.application %} · <a href="{{v.application}}">{{t('guidance' if v.get('application_mode')=='guidance' else 'open')}}</a>{% endif %}</p>{% endif %}{% else %}{{t('nofact')}}{% endfor %}</div>{{speak()}}{% if response|length in (2,3) %}<form action="/compare">{% for row in response %}<input type="hidden" name="id" value="{{row.id}}">{% endfor %}<button>{{t('compare')}}</button></form>{% endif %}</article>{% elif response==[] and not topic %}<p data-readable data-autospeak>{{t('nofact')}}</p><a href='/help'>{{t('source')}}</a>{{speak()}}{% endif %}{% if topic %}<div class="answer"  data-readable><h2>{{t(topic)}}</h2><p>{{t(topic+'a')}}</p></div>{{speak()}}{% endif %}<a class="quiet" href="/finder">{{t('find')}}</a></section>
+{% else %}<a class="quiet" href="/home">{{t('home')}}</a>{% endif %}
+{% endblock %}
