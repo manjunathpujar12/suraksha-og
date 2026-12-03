@@ -103,7 +103,7 @@ def install(app, path):
             response.set_cookie(
                 "suraksha",
                 g.token,
-                max_age=1800,
+                int(time.time()) + (30 * 24 * 60 * 60),
                 httponly=True,
                 samesite="Lax",
                 secure=app.config["SECURE_COOKIE"]
