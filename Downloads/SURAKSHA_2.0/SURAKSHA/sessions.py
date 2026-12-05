@@ -1,76 +1,84 @@
 
-"""Anonymous, idle-expiring sessions. Serialize each request to prevent lost writes."""
+"""Anonymous sessions stored in Supabase PostgreSQL."""
 
 import hashlib
 import json
 import os
 import secrets
-import sqlite3
-import time
-from contextlib import closing
-from flask import g, request, abort
+from datetime import datetime, timedelta, timezone
+
+from flask import g, request, abort, make_response
+from supabase import create_client
 
 
-def install(app, path):
+SESSION_DAYS = 400
 
-    # Vercel serverless filesystem is read-only except /tmp.
-    if os.environ.get("VERCEL"):
-        path = "/tmp/suraksha_sessions.db"
 
-    # Create the database directory if it does not exist.
-    os.makedirs(os.path.dirname(os.path.abspath(path)), exist_ok=True)
+def utc_now():
+    return datetime.now(timezone.utc)
 
-    # Initialize the SQLite database.
-    with closing(sqlite3.connect(path)) as db:
-        db.execute(
-            "CREATE TABLE IF NOT EXISTS sessions "
-            "(id TEXT PRIMARY KEY, expires INTEGER, data TEXT)"
+
+def install(app, path=None):
+    # Connect to the Suraksha Supabase project.
+    supabase_url = os.getenv("SUPABASE_URL")
+    supabase_key = os.getenv("SUPABASE_SERVICE_ROLE_KEY")
+
+    if not supabase_url or not supabase_key:
+        raise RuntimeError(
+            "Missing SUPABASE_URL or SUPABASE_SERVICE_ROLE_KEY environment variable."
         )
-        db.execute(
-            "CREATE INDEX IF NOT EXISTS expiry ON sessions(expires)"
-        )
-        db.commit()
+
+    supabase = create_client(supabase_url, supabase_key)
 
     @app.cli.command("purge-sessions")
     def purge_sessions():
-        """Remove expired sessions."""
-        with closing(sqlite3.connect(path)) as db:
-            db.execute(
-                "DELETE FROM sessions WHERE expires <= ?",
-                (int(time.time()),)
-            )
-            db.commit()
+        """Remove expired anonymous sessions."""
+        now = utc_now().isoformat()
+
+        result = (
+            supabase.table("anonymous_sessions")
+            .delete()
+            .lt("expires_at", now)
+            .execute()
+        )
+
+        print("Expired sessions cleanup completed.")
 
     @app.before_request
     def load():
         if request.endpoint == "static":
             return
 
-        db = g.db = sqlite3.connect(path, timeout=12)
-        db.execute("BEGIN IMMEDIATE")
-
-        now = int(time.time())
-        db.execute(
-            "DELETE FROM sessions WHERE expires <= ?",
-            (now,)
-        )
-
         token = request.cookies.get("suraksha", "")
         digest = hashlib.sha256(token.encode()).hexdigest()
+        now = utc_now().isoformat()
 
-        found = db.execute(
-            "SELECT data FROM sessions WHERE id = ?",
-            (digest,)
-        ).fetchone()
+        try:
+            result = (
+                supabase.table("anonymous_sessions")
+                .select("data")
+                .eq("id", digest)
+                .gt("expires_at", now)
+                .limit(1)
+                .execute()
+            )
+        except Exception:
+            app.logger.exception("Could not load anonymous session from Supabase.")
+            abort(503, description="Session storage is temporarily unavailable.")
+
+        found = result.data[0] if result.data else None
 
         g.token = token if found else secrets.token_urlsafe(32)
         g.sid = hashlib.sha256(g.token.encode()).hexdigest()
 
-        g.state = (
-            json.loads(found[0])
-            if found
-            else {"csrf": secrets.token_urlsafe(24)}
-        )
+        if found and isinstance(found.get("data"), dict):
+            g.state = found["data"]
+        else:
+            g.state = {}
+
+        # Ensure every session has a CSRF token.
+        if not g.state.get("csrf"):
+            g.state["csrf"] = secrets.token_urlsafe(24)
 
         if request.method == "POST" and not secrets.compare_digest(
             request.form.get("csrf", "").encode(),
@@ -83,33 +91,49 @@ def install(app, path):
         if not hasattr(g, "state"):
             return response
 
-        if getattr(g, "clear", False):
-            g.db.execute(
-                "DELETE FROM sessions WHERE id = ?",
-                (g.sid,)
-            )
-            response.delete_cookie("suraksha")
-
-        elif response.status_code < 500:
-            g.db.execute(
-                "INSERT OR REPLACE INTO sessions VALUES (?, ?, ?)",
+        try:
+            if getattr(g, "clear", False):
                 (
-                    g.sid,
-                    int(time.time()) + 10 * 365 * 24 * 60 * 60,
-                    json.dumps(g.state)
+                    supabase.table("anonymous_sessions")
+                    .delete()
+                    .eq("id", g.sid)
+                    .execute()
                 )
-            )
+                response.delete_cookie("suraksha")
 
-            response.set_cookie(
-                "suraksha",
-                g.token,
-                max_age=10 * 365 * 24 * 60 * 60,
-                httponly=True,
-                samesite="Lax",
-                secure=app.config["SECURE_COOKIE"]
-            )
+            elif response.status_code < 500:
+                now = utc_now()
+                expires = now + timedelta(days=SESSION_DAYS)
 
-        g.db.commit()
+                (
+                    supabase.table("anonymous_sessions")
+                    .upsert(
+                        {
+                            "id": g.sid,
+                            "data": g.state,
+                            "updated_at": now.isoformat(),
+                            "expires_at": expires.isoformat(),
+                        },
+                        on_conflict="id",
+                    )
+                    .execute()
+                )
+
+                response.set_cookie(
+                    "suraksha",
+                    g.token,
+                    max_age=SESSION_DAYS * 24 * 60 * 60,
+                    httponly=True,
+                    samesite="Lax",
+                    secure=app.config["SECURE_COOKIE"],
+                )
+
+        except Exception:
+            app.logger.exception("Could not save anonymous session to Supabase.")
+            response = make_response(
+                "Session storage is temporarily unavailable. Please try again.",
+                503,
+            )
 
         response.headers["Cache-Control"] = "no-store"
         response.headers["Referrer-Policy"] = "no-referrer"
@@ -122,8 +146,3 @@ def install(app, path):
         )
 
         return response
-
-    @app.teardown_request
-    def close(_):
-        if hasattr(g, "db"):
-            g.db.close()

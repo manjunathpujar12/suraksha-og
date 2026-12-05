@@ -11,6 +11,7 @@ function notice(key, busy=false) {
 }
 function stop() {
   cancelAuto();
+  document.querySelectorAll('[data-mic]').forEach(b => b.classList.toggle('is-listening', false));
   if (recognition) {
     recognition.onresult = recognition.onend = recognition.onerror = null;
     recognition.abort();
@@ -63,10 +64,22 @@ document.querySelectorAll('[data-mic]').forEach(button => {
       recognition = new Recognition();
       recognition.lang = locales[lang];
       recognition.interimResults = false;
-      recognition.onstart = () => notice('listening', true);
-      recognition.onerror = () => notice('unavailable');
-      recognition.onend = () => { if (state.classList.contains('busy')) notice(''); };
-      recognition.onresult = event => confirmWords(document.getElementById(button.dataset.mic), event.results[0][0].transcript, button);
+      recognition.onstart = () => {
+        button.classList.toggle('is-listening', true);
+        notice('listening', true);
+      };
+      recognition.onerror = () => {
+        button.classList.toggle('is-listening', false);
+        notice('unavailable');
+      };
+      recognition.onend = () => {
+        button.classList.toggle('is-listening', false);
+        if (state.classList.contains('busy')) notice('');
+      };
+      recognition.onresult = event => {
+        button.classList.toggle('is-listening', false);
+        confirmWords(document.getElementById(button.dataset.mic), event.results[0][0].transcript, button);
+      };
       recognition.start();
     } catch { notice('unavailable'); }
   };

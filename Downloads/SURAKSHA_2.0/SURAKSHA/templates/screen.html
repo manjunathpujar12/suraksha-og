@@ -1,6 +1,6 @@
 {% extends 'base.html' %}
 {% macro speak() %}<button type="button" class="quiet js-only" data-speak>◖ {{t('listen')}}</button>{% endmacro %}
-{% macro mic(id) %}<button class="quiet js-only" type="button" data-mic="{{id}}">◎ {{t('mic')}}</button>{% endmacro %}
+{% macro mic(id) %}<button class="quiet js-only" type="button" data-mic="{{id}}"><span class="mic-icon" aria-hidden="true">◎</span>{{t('mic')}}<span class="mic-hint" aria-hidden="true">TAP TO SPEAK</span></button>{% endmacro %}
 {% macro rules(r) %}{% if r.group %}<strong>{{t(r.group)}}</strong><ul>{% for sub in r['items'] %}<li>{{rules(sub)}}</li>{% endfor %}</ul>{% else %}{{L(r.text)}}{% endif %}{% endmacro %}
 {% macro cost(v) %}{% if v.id=="pmjay" and v.premium and v.premium.paise==0 %}{{t("freecover")}}{% elif v.premium %}₹{{'%.2f'|format(v.premium.paise/100)}} · {{t(v.premium.frequency)}}{% if s.budget is not none %}<br>{{t('within' if v.premium.paise <= s.budget*100*(12 if v.premium.frequency=='annual' else 1) else 'over')}}{% endif %}{% elif v.get('cost_note') %}{{L(v.cost_note.text)}}{% else %}{{t('officialcheck')}}{% endif %}{% endmacro %}
 {% macro sections(v) %}
